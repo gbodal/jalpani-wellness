@@ -1,0 +1,2625 @@
+
+
+<title>SAKHI-60 RESET Effervescent Tablets | JalPani Wellness</title>
+<style>
+/* ================= ROOT VARIABLES ================= */
+:root{
+  --brand:#c7189b;
+  --bg:#F4FFF9;
+  --card:#B4F0B4;
+  --text:#24456E;
+  --accent:#FFD700;
+}
+
+/* ================= GLOBAL ================= */
+*{box-sizing:border-box;}
+
+body{
+  max-width:1500px;
+  margin:0 1% ;
+  font-family:Poppins,Arial,, sans-serif ,Arial;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+  overflow-x:hidden;
+}
+
+
+
+h1,h2,h3{color:var(--brand);}
+h2{color:#C724AE;}
+
+/* ================= 1 HERO ================= */
+section {
+  padding: 10px 2%;   /* slightly increased for better balance */
+}
+
+.hero {
+  background: #fFFFFF;   /* ✅ fixed color */
+}
+
+/* ---------- GRID LAYOUT ---------- */
+.GRID {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;   /* balanced ratio */
+  gap: 60px;                          /* reduced from 100px */
+  align-items: center;
+}
+
+/* ---------- GALLERY ---------- */
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 80px;
+  gap: 10px;
+  padding: 10px;                      /* keeps inner spacing clean */
+  background: #FFF;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  align-items: stretch;
+}
+
+/* OPTIONAL SECOND BOX */
+.gallery2 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #FFFFFF;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+/* ---------- TRUST BADGES ---------- */
+.trustbar-mini span {
+  background: #fff;
+  padding: 8px 14px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+/* ---------- MAIN IMAGE (FIXED ISSUE) ---------- */
+.main-image {
+  width: 100%;        /* ✅ full width */
+  height: 100%;
+  margin: 0;          /* ❌ removed auto */
+  padding: 0;         /* ❌ removed gap */
+  border-radius: 14px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.main-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  /* ✅ fills properly */
+  display: block;
+  border-radius: 14px;
+}
+
+/* ---------- THUMBNAILS ---------- */
+.thumbnails {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.thumbnails img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 2px solid #eee;
+  transition: 0.3s;
+}
+
+.thumbnails img:hover {
+  border-color: #ffffff;   /* replaced var(--brand) */
+  transform: translateY(-3px);
+}
+
+/* ---------- HERO DETAILS ---------- */
+.hero-points {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.hero-point {
+  background: #FFF;
+  border-radius: 14px;
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #37cc05;
+}
+
+/* ---------- MOBILE RESPONSIVE (VERY IMPORTANT) ---------- */
+@media (max-width: 768px) {
+
+  .GRID {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .thumbnails {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .thumbnails img {
+    width: 60px;
+    height: 60px;
+  }
+}
+/* ---------- PRICE ---------- */
+.price-box{
+  background:linear-gradient(135deg,rgba(247, 240, 240,1),rgba(36,199,199,0.1));
+  border:1px solid rgba(0,211,56,.22);
+  padding:5px;
+  border-radius:18px;
+  margin-top:0px;
+}
+  .price-flex{
+  display:flex;
+  gap:5px;
+  justify-content:center;
+  align-items:stretch;
+  flex-wrap:wrap;   /* mobile responsive */
+  margin-top:0px;
+}
+  @media(max-width:768px){
+  .price-flex{
+    flex-direction:column;
+    align-items:center;
+  }
+}
+.price-box1pack{
+  background:linear-gradient(135deg,rgba(255, 255, 255,1),rgba(55,204,5,0.6));
+  border:1px solid rgba(0,211,56,.22);
+  padding:18px;
+  border-radius:18px;
+  margin-top:10px;
+}
+  .price-box2pack{
+  background:linear-gradient(135deg,rgba(255, 255, 255,1),rgba(199,36,174,0.4));
+  border:1px solid rgba(0,211,56,.22);
+  padding:18px;
+  border-radius:18px;
+  margin-top:10px;
+}
+  .price-box3pack{
+  background:linear-gradient(135deg,rgba(255, 255, 255,1),rgba(255,242,0,0.4));
+  border:1px solid rgba(0,211,56,.22);
+  padding:18px;
+  border-radius:18px;
+  margin-top:10px;
+}
+   .price-box1pack:hover,
+  .price-box2pack:hover,
+.price-box3pack:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+.price1{font-size:12;font-weight:100;color:var(--brand);}
+.mrp span{text-decoration:line-through;}
+
+.hero-buttons{
+  display:flex;
+  gap:12px;
+  margin-top:16px;
+}
+
+.hero-buttons button{
+  flex:1;
+  padding:14px;
+  border:NONE;
+  border-radius:999px;
+  font-weight:800;
+  cursor:pointer;
+  transition:.25s;
+}
+
+.btn-one{background:#37CC05;color:#000;}
+.btn-two{background:#C724AE;color:#000;}
+.btn-three{background:#FFF200;color:#000;}
+
+.hero-buttons button:hover{
+  transform:translateY(-3px);
+  box-shadow:0 12px 22px rgba(0,0,0,.12);
+}
+    /* =====2 RUNNING TRUST SECTION ===== */
+  body{
+    margin:25;
+    font-family:Arial, sans-serif;
+}
+
+.trust-section{
+    background:#566A82;
+    color:#fff;
+    padding:18px 0;
+    overflow:hidden;
+    position:relative;
+}
+
+.trust-wrapper{
+    display:flex;
+    width:max-content;
+    animation:scrollRightToLeft 25s linear infinite;
+}
+
+.trust-section:hover .trust-wrapper{
+    animation-play-state:paused;
+}
+
+.trust-item{
+    display:flex;
+    align-items:center;
+    margin:2px 40px;
+    font-size:15px;
+    white-space:nowrap;
+}
+
+.trust-item i{
+    margin-right:10px;
+    font-size:18px;
+    color:#22c55e;
+}
+
+/* Gradient fade effect */
+.trust-section::before,
+.trust-section::after{
+    content:"";
+    position:absolute;
+    top:0;
+    width:80px;
+    height:100%;
+    z-index:2;
+}
+
+.trust-section::before{
+    left:0;
+    background:linear-gradient(to right, #0f172a, transparent);
+}
+
+.trust-section::after{
+    right:0;
+    background:linear-gradient(to left, #0f172a, transparent);
+}
+
+@keyframes scrollRightToLeft{
+    0%{
+        transform:translateX(0);
+    }
+    100%{
+        transform:translateX(-50%);
+    }
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .trust-item{
+        font-size:13px;
+        margin:0 25px;
+    }
+}
+  /* ===== 3 month pack SECTION ===== */
+.pack-section{
+  padding:60px 20px;
+  background:#F6FFF9;
+  font-family:Arial, sans-serif;
+  text-align:center;
+}
+
+.pack-title{
+  font-size:32px;
+  font-weight:700;
+  margin-bottom:40px;
+  color:#1a1a1a;
+}
+
+/* ===== GRID ===== */
+.pack-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(clamp(260px, 30%, 350px), 1fr));
+  gap:clamp(16px, 3vw, 30px);
+}
+
+/* ===== CARD ===== */
+.pack-card{
+  background:#fff;
+  border-radius:18px;
+  padding:20px 20px;
+  width:320px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  transition:0.35s;
+  position:relative;
+  overflow:hidden;
+}
+
+.pack-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 20px 45px rgba(0,0,0,0.15);
+}
+
+/* BEST VALUE CARD */
+.featured{
+  border:2px solid #28C925;
+  transform:scale(1.05);
+}
+
+/* BADGE */
+.badge{
+  position:absolute;
+  top:15px;
+  right:-40px;
+  background:#28C925;
+  color:#fff;
+  padding:6px 50px;
+  font-size:13px;
+  transform:rotate(45deg);
+  font-weight:bold;
+}
+
+/* TEXT */
+.pack-name{
+  font-size:22px;
+  font-weight:700;
+  margin-bottom:10px;
+}
+
+.pack-desc{
+  font-size:14px;
+  color:#666;
+  margin-bottom:20px;
+}
+
+/* PRICE */
+.price{
+  font-size:34px;
+  font-weight:bold;
+  color:#111;
+}
+
+.old-price{
+  text-decoration:line-through;
+  color:#999;
+  font-size:16px;
+}
+
+.save{
+  color:#28C925;
+  font-weight:600;
+  margin-top:8px;
+}
+
+/* FEATURES */
+.features{
+  text-align:left;
+  margin:20px 0;
+  font-size:15px;
+}
+
+.features li{
+  margin:8px 0;
+  list-style:none;
+}
+
+/* BUTTON */
+.buy-btn{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:10px;
+  background:#28C925;
+  color:white;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.buy-btn:hover{
+  background:#1ea31c;
+}
+.combo-img{
+  width:100%;
+  height:auto;
+  object-fit:contain;
+  cursor:pointer;
+  transition:0.3s ease;
+}
+
+.combo-img:hover{
+  transform:scale(1.03);
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .featured{
+    transform:scale(1);
+  }
+}
+/* ================= CONVERSION BOOSTER ================= */
+
+.conversion-booster{
+  background:#ffffff;
+  padding:20px 5%;
+  text-align:center;
+}
+
+.conversion-booster h2{
+  font-size:32px;
+  margin-bottom:10px;
+  color:#C724AE;
+}
+
+.booster-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:25px;
+  max-width:1200px;
+  margin:auto;
+}
+
+.booster-card{
+  background:linear-gradient(135deg,#F4FFF9,#FFE6F6);
+  padding:25px;
+  border-radius:18px;
+  box-shadow:0 12px 25px rgba(0,0,0,0.08);
+  transition:.35s;
+}
+
+.booster-card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 18px 40px rgba(0,0,0,0.15);
+}
+
+.booster-card h3{
+  margin-bottom:10px;
+  font-size:20px;
+  color:#24456E;
+}
+
+.booster-card p{
+  font-size:15px;
+  color:#555;
+}
+
+.booster-highlight{
+  margin-top:40px;
+  font-weight:700;
+  color:#28C925;
+  font-size:18px;
+}
+
+.booster-cta button{
+  margin-top:25px;
+  padding:14px 28px;
+  border:none;
+  border-radius:999px;
+  background:#37CC05;
+  color:#fff;
+  font-size:16px;
+  font-weight:700;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.booster-cta button:hover{
+  transform:translateY(-3px);
+  box-shadow:0 12px 22px rgba(0,0,0,.15);
+}
+
+
+/* ================= desolving Tab================= */
+
+.effervescent-section{
+  /*  display:grid;
+  grid-template-columns:1fr 1fr;*/
+  text-align:center;
+  padding:20px 20px;
+  background:linear-gradient(180deg,#f6fff9,#ffffff);
+  font-family:Arial, sans-serif;
+}
+
+/* Glass */
+.glass{
+  width:160px;
+  height:260px;
+  margin:40px auto;
+  border:3px solid #24c7c7;
+  border-radius:1px 1px 40px 40px;
+  box-shadow:-16px 20px 20px rgba(49, 173, 157,0.5);
+  position:relative;
+  overflow:hidden;
+}
+
+/* Water */
+.water{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  height:65%;
+  background:linear-gradient(to top,#24c7c7aa,#24c7c733);
+}
+
+/* Tablet */
+.tablet{
+  width:45px;
+  height:45px;
+  background:#CFBD84;
+  border-radius:50%;
+  position:absolute;
+  top:-60px;
+  left:50%;
+  transform:translateX(-50%);
+  box-shadow:0 0 10px rgba(0,0,0,0.2);
+
+  animation:dropTablet 8s ease-in-out infinite;
+}
+@keyframes dropTablet{
+
+  0%{
+    top:-60px;
+    opacity:1;
+  }
+
+  40%{
+    top:120px;
+  }
+
+  70%{
+    top:140px;
+    transform:translateX(-50%) scale(0.7);
+    opacity:.6;
+  }
+
+  100%{
+    top:160px;
+    opacity:0;
+  }
+}
+/* Tablet Drop
+@keyframes dropTablet{
+  0%{top:-60px;}
+  60%{top:110px;}
+  100%{
+    top:110px;
+    opacity:0;
+    transform:translateX(-50%) scale(1.6);
+  }
+} */
+
+/* Bubbles */
+.bubble{
+  position:absolute;
+  bottom:60px;
+  width:8px;
+  height:8px;
+  background:white;
+  border-radius:50%;
+  opacity:0;
+  animation:fizz 1s infinite;
+}
+
+.b1{left:20%; animation-delay:.2s;}
+.b2{left:47%; animation-delay:.6s;}
+.b3{left:55%; animation-delay:1s;}
+.b4{left:65%; animation-delay:1.4s;}
+.b5{left:50%; animation-delay:1.8s;}
+.b6{left:38%; animation-delay:.3s;}
+.b7{left:50%; animation-delay:.7s;}
+.b8{left:59%; animation-delay:1s;}
+.b9{left:67%; animation-delay:1.4s;}
+.b10{left:52%; animation-delay:1.8s;}
+
+@keyframes fizz{
+  0%{
+    transform:translateY(0);
+    opacity:0;
+  }
+  30%{opacity:1;}
+  100%{
+    transform:translateY(-120px);
+    opacity:0;
+  }
+}
+
+/* ================= GRIDS & CARDS ================= */ 
+/* ================= 3D INGREDIENT CARDS ================= */
+
+.grid5{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:24px;
+  margin-top:30px;
+  perspective:1500px;
+}
+
+/* CARD BASE */
+/* CARD BASE */
+.card{
+  background:#FFFF;
+  padding: 5PX 5px;
+  border-radius:14px;
+  text-align:center;
+  box-shadow:0 10px 25px rgba(0,0,0,0.6);
+  transform-style:preserve-3d;
+  transition:transform .25s ease, box-shadow .25s ease;
+  will-change:transform;
+}
+
+/* IMAGE DEPTH */
+.card img{
+  width:100%;
+  border-radius:10px;
+  transform:translateZ(40px);
+  transition:transform .4s ease;
+}
+
+/* TITLE DEPTH */
+  .card h1{
+  color:##E91E63;
+    MARGIN:0PX;
+    font-size:40PX;
+    animation: mymove 5s infinite;
+    text-shadow: 7px 10px 20px #37CC05;
+}
+.card h3{
+  margin-top:5px;
+  transform:translateZ(30px);
+  color:#222;
+}
+
+/* TEXT DEPTH */
+.card p{
+  font-size:14px;
+  color:#555;
+  transform:translateZ(20px);
+}
+
+/* HOVER SHADOW BOOST */
+.card:hover{
+  box-shadow:0 25px 45px rgba(0,0,0,0.15);
+}
+
+/* Mobile fallback */
+@media(max-width:768px){
+  .card{
+    transform:none !important;
+  }
+  .image-section{
+    height:45vh;
+  }
+}
+
+
+/* ================= WOMEN HEALTH ================= */
+.women-health {
+  width: 100%;
+  padding: 40px 10px; /* Increased padding for better breathing room */
+  background: #ffffff;
+}
+
+.women-health h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.layout {
+  max-width: 1500px;
+  margin: auto;
+  display: grid;
+  grid-template-columns:1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+/* Base Card Style */
+.women-health .card {
+  background: #f0ffff; /* Changed to a lighter cyan for better contrast */
+  color: #0c5c0c;
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 14px;
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Smooth spring effect */
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+/* --- HOVER EFFECTS --- */
+
+.women-health .card:hover {
+  background: #00ffff; /* Darker cyan on hover */
+  transform: translateY(-5px) scale(1.02); /* Lifts up and grows slightly */
+  box-shadow: 0 10px 20px rgba(0, 255, 255, 0.2);
+  color: #000; /* Darker text for readability */
+}
+
+/* Icon Hover Effect */
+.card .icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease;
+}
+
+.women-health .card:hover .icon {
+  transform: rotate(-10deg) scale(1.1); /* Slight tilt and zoom for the icon */
+}
+
+/* Image Responsive Settings */
+.image img {
+  width: 100%;
+  max-width: 520px;
+  display: block;
+  margin: auto;
+  border-radius: 20px;
+  transition: transform 0.5s ease;
+}
+
+.image:hover img {
+  transform: scale(1.01); /* Very subtle zoom on the main image */
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+  .content {
+    grid-template-columns: 1fr; /* Stack cards on mobile */
+  }
+}
+
+/* ================= INGREDIENTS ================= */
+.grid5{ display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; align-items:stretch; } 
+  .card5{ 
+    background:#FFFFFF; 
+    padding:10px; 
+    border-radius:16px; 
+    box-shadow:0 12px 8px rgba(33,033,033,0.08);
+      text-align:center;
+  }
+  /* ================= HOW TO USE ================= */
+  .howuse-section{
+  background:#fff;
+  padding:50px 20px;
+  font-family:Poppins, sans-serif;
+}
+
+.howuse-title{
+  text-align:center;
+  font-size:32px;
+  color:#fff;
+  margin-bottom:40px;
+  position:relative;
+}
+
+/* layout */
+.howuse-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+  gap:40px;
+  align-items:center;
+  max-width:1200px;
+  margin:auto;
+}
+
+/* image */
+.howuse-image img{
+  width:100%;
+  max-width:480px;
+  border-radius:18px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* steps */
+.howuse-steps{
+  flex:1;
+}
+
+.step{
+  padding:15px 0;
+  border-bottom:1px solid #2E8B8B;
+}
+
+.step h3{
+  color:#0F7A6C;
+  margin-bottom:6px;
+  font-size:20px;
+}
+
+.step p{
+  color:#555;
+  font-size:16px;
+  line-height:1.6;
+}
+
+/* === A woman doesn’t gain weight grid 4 & card===== */
+/* === PCOS / PCOD Symptoms grid 6 & card2====== */
+  .grid6{ display:grid; grid-template-columns:(1fr,1fr)); gap:20px; align-items:center; } 
+  .card6{ 
+    background:#E8DFCF; 
+    padding:10px; 
+    border-radius:16px; 
+    box-shadow:0 12px 8px rgba(0,0,0,0.08);
+    text-align:center;}
+/* === testimonials grid 4 ======= */
+
+/* === MOBILE FIX (GLOBAL) ====== */
+@media (max-width: 600px){
+
+  body{
+    max-width:100%;
+  }
+
+  section{
+    padding:16px 16px;
+  }
+
+  h1{font-size:26px;}
+  h2{font-size:20px;}
+  h3{font-size:16px;}
+  p{font-size:14px;}
+
+  /* HERO */
+  .GRID{
+    grid-template-columns:1fr;
+    gap:30px;
+    padding:0;
+  }
+
+  /* GALLERY */
+  .gallery{
+    grid-template-columns:1fr;
+  }
+
+  .main-image{
+    max-width:100%;
+  }
+
+  .thumbnails{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+  }
+
+  .thumbnails img{
+    width:56px;
+    height:56px;
+  }
+
+  /* HERO POINTS */
+  .hero-points{
+    grid-template-columns:1fr;
+  }
+
+  .hero-buttons{
+    flex-direction:column;
+  }
+
+  /* WOMEN HEALTH */
+  .layout{
+    grid-template-columns: 1fr;
+    gap:24px;
+  }
+
+  .content{
+    grid-template-columns:1fr ;
+  }
+
+  /* PCOS SECTION */
+  .pcos-section{
+    padding:40px 16px;
+  }
+
+  .pcos-grid{
+    grid-template-columns:1fr;
+  }
+
+  /* INGREDIENTS / TRUST / SYMPTOMS */
+  .grid4,
+  .grid5{
+    grid-template-columns:1fr;
+    gap:16px;
+  }
+
+  /* TESTIMONIALS */
+  .testimonial{
+    padding:16px;
+    font-size:14px;
+  }
+
+  /* IMAGES */
+  img{
+    max-width:100%;
+    height:auto;
+  }
+
+}
+
+}
+/* ================= DYNAMIC SECTION ================= */
+
+.dynamic-section{
+  margin:60px 0;
+  text-align:center;
+  padding:0 20px;
+}
+
+.intro{
+  max-width:900px;
+  margin:auto;
+  font-size:18px;
+  line-height:1.6;
+}
+  /* ================= science-section ================= */
+.science-section{
+  padding:70px 20px;
+  background:#f6fffb;
+  text-align:center;
+  font-family:Arial, sans-serif;
+}
+
+.science-section h2{
+  font-size:32px;
+  margin-bottom:10px;
+  color:#0a7f6f;
+}
+
+.science-sub{
+  color:#555;
+  margin-bottom:45px;
+}
+
+.science-grid{
+  display:flex;
+  gap:30px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.compare-card{
+  width:320px;
+  background:#fff;
+  border-radius:18px;
+  padding:30px;
+  text-align:left;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  transition:0.4s ease;
+}
+
+.compare-card:hover{
+  transform:translateY(-8px);
+}
+
+.compare-card ul{
+  padding-left:18px;
+  line-height:1.9;
+}
+
+.old{
+  border-top:5px solid #ff6b6b;
+}
+
+.new{
+  border-top:5px solid #24c7c7;
+  transform:scale(1.05);
+}
+
+/* Absorption bars */
+.absorption-bar{
+  margin-top:20px;
+  height:28px;
+  border-radius:20px;
+  background:#eee;
+  overflow:hidden;
+  position:relative;
+}
+
+.absorption-bar span{
+  position:absolute;
+  width:100%;
+  text-align:center;
+  line-height:28px;
+  font-size:13px;
+  font-weight:600;
+}
+
+.slow::before{
+  content:"";
+  display:block;
+  height:100%;
+  width:40%;
+  background:#ff6b6b;
+}
+
+.fast::before{
+  content:"";
+  display:block;
+  height:100%;
+  width:90%;
+  background:linear-gradient(90deg,#24c7c7,#0a7f6f);
+}
+  /* Smooth animation base */
+.compare-card{
+  position:relative;
+  overflow:hidden;
+  transition:all 0.45s ease;
+  cursor:pointer;
+}
+
+/* Glow background effect */
+.compare-card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(120deg,transparent,rgba(36,199,199,0.15),transparent);
+  opacity:0;
+  transition:0.5s;
+}
+
+/* Hover activation */
+.compare-card:hover{
+  transform:translateY(-12px) scale(1.03);
+  box-shadow:0 20px 45px rgba(0,0,0,0.18);
+}
+
+.compare-card:hover::before{
+  opacity:1;
+}
+
+/* Text highlight */
+.compare-card:hover h3{
+  color:#0a7f6f;
+  transition:0.3s;
+}
+
+/* List animation */
+.compare-card li{
+  transition:0.3s;
+}
+
+.compare-card:hover li{
+  transform:translateX(6px);
+}
+  /* Smooth animation base */
+.compare-card{
+  position:relative;
+  overflow:hidden;
+  transition:all 0.45s ease;
+  cursor:pointer;
+}
+
+/* Glow background effect */
+.compare-card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(120deg,transparent,rgba(36,199,199,0.15),transparent);
+  opacity:0;
+  transition:0.5s;
+}
+
+/* Hover activation */
+.compare-card:hover{
+  transform:translateY(-12px) scale(1.03);
+  box-shadow:0 20px 45px rgba(0,0,0,0.18);
+}
+
+.compare-card:hover::before{
+  opacity:1;
+}
+
+/* Text highlight */
+.compare-card:hover h3{
+  color:#0a7f6f;
+  transition:0.3s;
+}
+
+/* List animation */
+.compare-card li{
+  transition:0.3s;
+}
+
+.compare-card:hover li{
+  transform:translateX(6px);
+}
+  
+  
+  /* ===== APPLE STYLE REVEAL ===== */
+
+.reveal{
+  opacity:0;
+  transform:translateY(80px) scale(0.95);
+  transition:all 1s cubic-bezier(.22,.61,.36,1);
+}
+
+/* When visible */
+.reveal.active{
+  opacity:1;
+  transform:translateY(0) scale(1);
+}
+
+/* Smooth parallax feel */
+.compare-card{
+  will-change:transform;
+  transition:transform .6s ease, box-shadow .6s ease;
+}
+
+/* Premium focus effect */
+.science-section.active .old{
+  opacity:.6;
+  transform:scale(.95);
+}
+
+.science-section.active .new{
+  transform:scale(1.08);
+  box-shadow:0 30px 70px rgba(0,0,0,0.18);
+}
+
+/* Absorption bars animation */
+.absorption-bar::before{
+  content:"";
+  display:block;
+  height:100%;
+  width:0%;
+  transition:width 1.8s cubic-bezier(.22,.61,.36,1);
+}
+
+.science-section.active .slow::before{
+  width:40%;
+}
+
+.science-section.active .fast::before{
+  width:90%;
+}
+  
+  
+  
+  .new{
+  z-index:2;
+}
+
+.science-grid:hover .old{
+  opacity:0.6;
+  transform:scale(0.96);
+}
+
+.science-grid:hover .new{
+  opacity:1;
+  transform:scale(1.08);
+}
+/* ================= GRID ================= */
+
+.dynamic-grid{
+  display:grid;
+ grid-template-columns:repeat(auto-fit, minmax(320px, 1fr));
+  gap:24px;
+  margin-top:30px;
+  perspective:1500px;
+}
+
+/* ================= CARD ================= */
+
+.dcard{
+  background:linear-gradient(145deg,#FEF3C6,#f4fff9);
+  border-radius:14px;
+  padding:24px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+  transition:all .45s ease;
+  transform-style:preserve-3d;
+  position:relative;
+  overflow:hidden;
+}
+
+/* TEXT */
+
+.dcard h3{
+  font-size:20px;
+  margin-bottom:10px;
+  transition:.3s;
+}
+
+.dcard p{
+  font-size:15px;
+  color:#555;
+  opacity:.85;
+  transition:.4s;
+}
+
+/* ================= GLOW EFFECT ================= */
+
+.dcard::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:radial-gradient(
+      circle at var(--x,50%) var(--y,50%),
+      rgba(40,201,37,0.25),
+      transparent 60%
+  );
+  opacity:0;
+  transition:.3s;
+}
+
+/* ================= HOVER ================= */
+
+.dcard:hover{
+  transform:translateY(-12px) scale(1.03);
+  box-shadow:0 25px 50px rgba(0,0,0,0.15);
+}
+
+.dcard:hover::before{
+  opacity:1;
+}
+
+.dcard:hover h3{
+  color:#28C925;
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width:1024px){
+  .dynamic-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .intro{
+    font-size:17px;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width:768px){
+
+  .dynamic-grid{
+    grid-template-columns:1fr;
+    gap:18px;
+  }
+
+  .dynamic-section{
+    margin:40px 0;
+  }
+
+  .intro{
+    font-size:16px;
+  }
+
+  .dcard{
+    padding:20px;
+  }
+
+  .dcard h3{
+    font-size:18px;
+  }
+
+  .dcard p{
+    font-size:14px;
+  }
+
+  /* Disable hover animation on touch devices */
+  .dcard:hover{
+    transform:none;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width:480px){
+  .intro{
+    font-size:15px;
+    line-height:1.5;
+  }
+}
+
+/* ================= UNIQUE INGREDIENTS SECTION ================= */
+.ingredients-wrap {
+    padding: 80px 5%;
+    background: #fdfdfd;
+    overflow: hidden;
+}
+
+.ingredients-wrap h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 50px;
+    color: #24456E;
+}
+
+/* The Hex Grid Container */
+.hex-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1500px;
+    margin: 0 auto;
+    gap: 15px;
+}
+
+/* The Hexagon Shape */
+.hex-card {
+    position: relative;
+    width: 280px;
+    height: 320px;
+    background: #EDEBED;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+    transition: all 0.4s ease;
+    border: 1px solid #eee;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* Image styling within Hex */
+.hex-card img {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 4px solid #f4fff9;
+    transition: transform 0.5s ease;
+}
+
+.hex-card h3 {
+    font-size: 18px;
+    color: #0c5c0c;
+    margin: 10px 0 5px 0;
+}
+
+.hex-card p {
+    font-size: 13px;
+    line-height: 1.4;
+    color: #666;
+    margin: 0;
+   transition:0.4s ease;
+}
+  .sub-head{
+  text-align:center;
+  color:#0a7f6f;
+  margin-bottom:30px;
+  font-size:18px;
+  font-weight:500;
+}
+
+
+
+/* HOVER EFFECTS */
+.hex-card:hover {
+    background: #EBCBF2;
+    transform:translateY(-8px); /* transform: translateY(-10px)*/ scale(1.05);
+    z-index: 10;
+   box-shadow:0 15px 30px rgba(0,0,0,0.12);
+}
+
+.hex-card:hover img {
+    transform: rotate(10deg) scale(1.1);
+}
+
+/* Dark Green Theme for every second card to create a pattern */
+.hex-card:nth-child(even) {
+    background: #f9f9f9;
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 768px) {
+    .hex-card {
+        width: 100%;
+        clip-path: none; /* Revert to standard cards on mobile for readability */
+        height: auto;
+        border-radius: 20px;
+        margin-bottom: 15px;
+    }
+}
+/* ================= trust bar ================= */ 
+/* ===== TRUST BAR SECTION ===== */
+
+.trust-section1{
+  width:AUTO;
+  padding:40px 20px;
+  background:#fff;
+}
+
+.trustbar{
+  max-width:1500px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(6,1fr);
+  gap:20px;
+}
+
+.bar{
+  background:#FAFf88;
+  padding:10px;
+  text-align:center;
+  border-radius:14px;
+  font-weight:600;
+  font-family:Poppins, sans-serif;
+  box-shadow:0 6px 18px rgba(0,0,0,0.06);
+  transition:all .35s ease;
+}
+
+.bar img{
+  width:60px;
+  height:60px;
+  object-fit:contain;
+  margin-bottom:5px;
+}
+
+.bar p{
+  margin:0;
+  font-size:15px;
+  color:#222;
+}
+
+/* HOVER (Premium feel) */
+.bar:hover{
+  transform:translateY(-6px);
+  box-shadow:0 12px 28px rgba(0,255,0,5);
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media(max-width:1024px){
+  .trustbar{
+    grid-template-columns:repeat(3,1fr);
+  }
+}
+
+@media(max-width:600px){
+  .trustbar{
+    grid-template-columns:repeat(1,1fr);
+  }
+
+  .bar img{
+    width:65px;
+    height:65px;
+  }
+}
+
+/* ===== STICKY BAR ===== */
+
+.sticky-bar{
+  position:fixed;
+  bottom:0;
+  left:0;
+  width:100%;
+  background:#ffffff;
+  box-shadow:0 -6px 25px rgba(0,0,0,0.15);
+  padding:12px 20px;
+  z-index:9999;
+
+  transform:translateY(100%);
+  transition:0.5s ease;
+}
+
+/* show animation */
+.sticky-bar.show{
+  transform:translateY(0);
+}
+
+.sticky-content{
+  max-width:1500px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+
+/* LEFT SIDE */
+.sticky-info{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.sticky-price{
+  font-size:22px;
+  font-weight:800;
+  color:#37CC05;
+}
+
+.sticky-mrp{
+  text-decoration:line-through;
+  color:#888;
+}
+
+.sticky-save{
+  background:#FFE6F6;
+  color:#C724AE;
+  padding:4px 10px;
+  border-radius:20px;
+  font-size:13px;
+  font-weight:600;
+}
+
+/* BUTTONS */
+.sticky-actions{
+  display:flex;
+  gap:12px;
+}
+
+.sticky-cart{
+  background:#fff;
+  border:2px solid #37CC05;
+  color:#37CC05;
+  padding:12px 20px;
+  border-radius:8px;
+  font-weight:700;
+  cursor:pointer;
+}
+
+.sticky-buy{
+  background:#37CC05;
+  color:#fff;
+  border:none;
+  padding:12px 24px;
+  border-radius:8px;
+  font-weight:700;
+  cursor:pointer;
+}
+
+/* hover */
+.sticky-buy:hover{
+  transform:translateY(-2px);
+  box-shadow:0 8px 18px rgba(0,0,0,0.2);
+}
+/* ================= MASTER MOBILE FIX ================= */
+@media (max-width:768px){
+
+  body{
+    margin:0;
+  }
+
+  /* HERO GRID */
+  .GRID{
+    grid-template-columns:1fr;
+    gap:25px;
+  }
+
+  /* Remove huge gaps */
+  .pack-grid,
+  .science-grid,
+  .booster-grid{
+    gap:20px;
+  }
+
+  /* Cards full width */
+  .pack-card,
+  .compare-card{
+    width:100%;
+  }
+
+  /* Reduce heading sizes */
+  h1{font-size:24px;}
+  h2{font-size:20px;}
+  h3{font-size:16px;}
+
+  /* Reduce section padding */
+  section{
+    padding:20px 16px;
+  }
+
+  /* Buttons full width */
+  .hero-buttons{
+    flex-direction:column;
+  }
+
+  .hero-buttons button{
+    width:100%;
+  }
+
+  /* Sticky bar mobile */
+  .sticky-content{
+    flex-direction:column;
+    gap:10px;
+    text-align:center;
+  }
+
+  .sticky-actions{
+    width:100%;
+  }
+
+  .sticky-buy,
+  .sticky-cart{
+    width:100%;
+  }
+
+  /* Hex cards normal shape */
+  .hex-card{
+    clip-path:none;
+    height:auto;
+    border-radius:16px;
+  }
+
+  /* Trust bar stack */
+  .trustbar{
+    grid-template-columns:1fr;
+  }
+
+  /* Disable heavy hover effects on mobile */
+  .compare-card:hover,
+  .dcard:hover,
+  .pack-card:hover{
+    transform:none;
+  }
+
+}
+  /* ================= FINAL MOBILE OPTIMIZATION ================= */
+@media (max-width:768px){
+
+  /* Remove body side margins */
+  body{
+    margin:0;
+    max-width:100%;
+  }
+
+  /* GLOBAL TEXT SCALE */
+  h1{font-size:24px !important;}
+  h2{font-size:20px !important;}
+  h3{font-size:16px !important;}
+  p{font-size:14px;}
+
+  section{
+    padding:24px 16px !important;
+  }
+
+  /* HERO GRID */
+  .GRID{
+    grid-template-columns:1fr !important;
+    gap:24px !important;
+  }
+
+  /* GALLERY FIX */
+  .gallery{
+    grid-template-columns:1fr !important;
+  }
+
+  .thumbnails{
+    flex-direction:row !important;
+    justify-content:center;
+    flex-wrap:wrap;
+  }
+
+  .thumbnails img{
+    width:55px;
+    height:55px;
+  }
+
+  /* HERO POINTS */
+  .hero-points{
+    grid-template-columns:1fr !important;
+  }
+
+  /* BUTTONS FULL WIDTH */
+  .hero-buttons{
+    flex-direction:column !important;
+  }
+
+  .hero-buttons button{
+    width:100%;
+  }
+
+  /* PACK CARDS */
+  .pack-grid{
+    grid-template-columns:1fr !important;
+    gap:20px;
+  }
+
+  .pack-card{
+    width:100% !important;
+  }
+
+  .featured{
+    transform:none !important;
+  }
+
+  /* SCIENCE SECTION */
+  .science-grid{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .compare-card{
+    width:100%;
+    transform:none !important;
+  }
+
+  /* BOOSTER */
+  .booster-grid{
+    grid-template-columns:1fr !important;
+  }
+
+  /* INGREDIENT HEX FIX */
+  .hex-card{
+    width:100% !important;
+    clip-path:none;
+    height:auto;
+    border-radius:16px;
+  }
+
+  /* WOMEN HEALTH */
+  .layout{
+    grid-template-columns:1fr !important;
+  }
+
+  .content{
+    grid-template-columns:1fr !important;
+  }
+
+  /* TRUST BAR */
+  .trustbar{
+    grid-template-columns:1fr !important;
+  }
+
+  /* STICKY BAR */
+  .sticky-content{
+    flex-direction:column;
+    text-align:center;
+    gap:10px;
+  }
+
+  .sticky-actions{
+    width:100%;
+  }
+
+  .sticky-buy,
+  .sticky-cart{
+    width:100%;
+  }
+
+  /* Disable heavy hover effects for mobile */
+  .compare-card:hover,
+  .dcard:hover,
+  .pack-card:hover,
+  .hex-card:hover{
+    transform:none !important;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  }
+
+}
+  </style>
+
+</head>
+
+<body>
+  
+<!-- HERO -->
+
+<section class="hero">
+  <div class="container">
+        <div class="GRID">
+      <!-- LEFT: PRODUCT GALLERY -->
+     <div class="gallery2">
+       <div class="gallery">
+     <div class="main-image">
+     <img id="mainImg"
+            src="https://static.wixstatic.com/media/1dd299_96182c3c06fd477aa70df2385cfc0d33~mv2.png"
+            alt="red tshirt woman">
+        
+        </div>
+     
+     <div class="thumbnails">
+       <img src="https://static.wixstatic.com/media/1dd299_11e2412e6ec346ab82267495976eb812~mv2.png" onclick="changeImg(this)">
+   
+          <img src="https://static.wixstatic.com/media/1dd299_96182c3c06fd477aa70df2385cfc0d33~mv2.png" onclick="changeImg(this)">
+<img src="https://static.wixstatic.com/media/1dd299_5f5883cabcd54f9795ec793604ef8378~mv2.png" onclick="changeImg(this)">
+<img src="https://static.wixstatic.com/media/1dd299_c211f87a1158441f8ca080f5c406cf31~mv2.png" onclick="changeImg(this)">
+<img src="https://static.wixstatic.com/media/1dd299_e4583ceb51264ffcb36ae5d936f8c69c~mv2.png" onclick="changeImg(this)">
+<img src="https://static.wixstatic.com/media/1dd299_418c6eee93254d2098461485ff48641c~mv2.png" onclick="changeImg(this)">
+   
+         </div><div class="hero-points">
+          <div class="hero-point" style="box-shadow:0px -3px 5px rgba(255,0,0,100);">
+  ✔ Regulates Periods
+</div>
+           <div class="hero-point" style="box-shadow:0px -3px 5px rgba(255,255,0,100);">✔ Supports Fertility</div>
+          <div class="hero-point" style="box-shadow:0px -3px 5px rgba(255,0,255,100);">✔ Controls Acne</div>
+          <div class="hero-point" style="box-shadow:0px -3px 5px rgba(0,0,255,100);">✔ Helps Weight Balance</div>
+         </div></div>
+</div>
+      <!-- RIGHT: PRODUCT DETAILS -->
+     <div>
+       
+     <div class="card"> 
+       <h1 style="color:#37CC05;font-size:40PX;">SAKHI-60 RESET</h1>
+
+<h2 style="color:#858585;font-size:25PX;">
+Gut Detox & PCOS Balance Effervescent Tablets
+</h2>
+
+<p style="color:#C724AE;font-weight:500;text-align:justify;">
+Daily Gut • Craving • Hormone Support by JalPani WellNess
+</p>
+
+</div>
+
+        <p style="text-align:justify;">
+<b>SAKHI-60 RESET Effervescent Tablets</b> are a next-generation
+gut & metabolic wellness formula designed for women managing
+PCOS, bloating, cravings, and hormonal stress.
+
+Each tablet dissolves instantly in water to deliver
+<b>prebiotic fiber, digestive herbs, stress adaptogens,
+and metabolism-support nutrients</b> that help restore
+daily balance from the inside out.</p>
+<p style="font-weight:700;color:#37CC05;">
+Sugar-Free | PCOS Friendly | No Artificial Preservatives<br></p>
+<p style="font-weight:700;color:#C724AE;">
+✔ Supports Gut Detox & Microbiome Balance  
+✔ Reduces Bloating & Digestive Discomfort  
+✔ Helps Control Sugar Cravings  
+✔ Supports Stress & Hormonal Balance</p>
+
+
+      
+<div class="stars">
+<span>★★★★★</span>
+<small>4.8/5 | 12,000+ Happy Women</small>
+</div>
+             <div class="price-box">
+         <div style="font-weight:800;color:#C724AE;text-align:center">Refreshing Lemon Mint Effervescent Taste</div
+            <div>
+              <div class="price-flex">
+              <div class="price-box1pack">
+              <div class="price1">₹599 (One Month)</div>
+                <div class="price1">30 Sachets</div>
+                   <div class="mrp">MRP <span>₹899</span></div>
+                     <div style="font-weight:800;color:#C724AE;">Save 33%</div>
+          </div>
+              <div class="price-box2pack">
+              <div class="price1">₹999 (Two Month)</div>
+                 <div class="price1">60 Sachets</div>
+                            <div class="mrp">MRP <span>₹1798</span></div> 
+                        <div style="font-weight:800;color:#C724AE;">Save 48%</div>
+          </div>
+              <div class="price-box3pack">
+              <div class="price1">₹1399 (Three Month)</div>
+                 <div class="price1">90 Sachets</div>
+                            <div class="mrp">MRP <span>₹2697</span></div> 
+                        <div style="font-weight:800;color:#C724AE;">Save 48%</div>
+          </div>
+
+          </div>
+</div>
+          <span class="offer-badge">🎁 Use Code: <b>JPWOMEN10</b> – Get 10% OFF</span>
+<div class="size-qty">
+<div><strong>Form:</strong> Effervescent Tablets
+<strong>Pack:</strong> 30 Tablets (1 Monthly Supply)</div>
+</div>
+          <div class="hero-buttons">
+                     	  <button class="btn-one" 
+onclick="window.open('https://www.jalpaniwellness.com/product-page/sakhi-60-reset-1-month-pack','_blank')">
+   		 Buy 1 Month Pack
+</button> 
+ <button class="btn-two"
+onclick="window.open('https://www.jalpaniwellness.com/product-page/sakhi-60-reset-2-month-pack','_blank')">
+Buy 2 Month Pack
+</button>
+ <button class="btn-three"
+onclick="window.open('https://www.jalpaniwellness.com/product-page/sakhi-60-reset-3-month-pack','_blank')">Buy 3 Month Pack
+</button>
+          </div>
+        </div>
+      </div>
+</section>
+
+  <!-- RUNNING TRUST SECTION -->
+  <section class="trust-section">
+    <div class="trust-wrapper">
+        <!-- Duplicate items for seamless infinite loop -->
+        
+        <div class="trust-item"><i class="fas fa-truck"></i>Free Shipping</div>
+        <div class="trust-item"><i class="fas fa-money-bill-wave"></i>Cash on Delivery</div>
+        <div class="trust-item"><i class="fas fa-undo"></i>Easy Returns</div>
+        <div class="trust-item"><i class="fas fa-lock"></i>Secure Payment</div>
+        <div class="trust-item"><i class="fas fa-headset"></i>24/7 Support</div>
+        <div class="trust-item"><i class="fas fa-shipping-fast"></i>Fast Delivery</div>
+        <div class="trust-item"><i class="fas fa-certificate"></i>100% Authentic</div>
+        <div class="trust-item"><i class="fas fa-shield-alt"></i>SSL Encrypted</div>
+        <div class="trust-item"><i class="fas fa-credit-card"></i>EMI Available</div>
+        <div class="trust-item"><i class="fas fa-rotate-left"></i>Easy Refunds</div>
+        <div class="trust-item"><i class="fas fa-map-marker-alt"></i>Order Tracking</div>
+        <div class="trust-item"><i class="fas fa-user-shield"></i>Buyer Protection</div>
+
+        <!-- Duplicate for smooth loop -->
+        <div class="trust-item"><i class="fas fa-truck"></i>Free Shipping</div>
+        <div class="trust-item"><i class="fas fa-money-bill-wave"></i>Cash on Delivery</div>
+        <div class="trust-item"><i class="fas fa-undo"></i>Easy Returns</div>
+        <div class="trust-item"><i class="fas fa-lock"></i>Secure Payment</div>
+        <div class="trust-item"><i class="fas fa-headset"></i>24/7 Support</div>
+        <div class="trust-item"><i class="fas fa-shipping-fast"></i>Fast Delivery</div>
+        <div class="trust-item"><i class="fas fa-certificate"></i>100% Authentic</div>
+        <div class="trust-item"><i class="fas fa-shield-alt"></i>SSL Encrypted</div>
+        <div class="trust-item"><i class="fas fa-credit-card"></i>EMI Available</div>
+        <div class="trust-item"><i class="fas fa-rotate-left"></i>Easy Refunds</div>
+        <div class="trust-item"><i class="fas fa-map-marker-alt"></i>Order Tracking</div>
+        <div class="trust-item"><i class="fas fa-user-shield"></i>Buyer Protection</div>
+
+    </div>
+</section>
+  <!-- PACK SECTION -->
+<section class="pack-section">
+
+<h2 class="pack-title">Choose Your Wellness Plan</h2>
+
+<div class="pack-grid">
+
+<!-- 1 MONTH -->
+<div class="pack-card">
+  <div class="pack-name">1 Month Pack</div>
+  <div class="pack-desc">Starter Wellness Support</div>
+
+  <div class="old-price">₹899</div>
+  <div class="price">₹599</div>
+  <div class="save">Save ₹300</div>
+
+  <ul class="features">
+   <li>✔ 30 Effervescent Tablets</li>
+<li>✔ Daily Gut Reset Support</li>
+<li>✔ Ideal Starter Plan</li>  </ul>
+
+ <div class="hero-buttons">
+           
+               <button class="btn-one"
+onclick="window.open('https://www.jalpaniwellness.com/product-page/sakhi-60-reset-1-month-pack','_blank')">
+    Buy One Month
+</button></div>
+</div>
+
+<!-- 2 MONTH -->
+<div class="pack-card featured">
+  <div class="badge">BEST VALUE</div>
+
+  <div class="pack-name">2 Months Pack</div>
+  <div class="pack-desc">Most Popular Choice</div>
+
+  <div class="old-price">₹1798</div>
+  <div class="price">₹999</div>
+  <div class="save">Save ₹799</div>
+
+  <ul class="features">
+<li>✔ 60 Tablets Supply</li>
+<li>✔ Visible Digestion Improvement</li>
+<li>✔ Most Popular Choice</li>  </ul>
+ <div class="hero-buttons">
+   <button class="btn-two"
+onclick="window.open('https://www.jalpaniwellness.com/product-page/sakhi-60-reset-2-month-pack','_blank')">
+    Buy Two Month
+</button></div>
+</div>
+
+<!-- 3 MONTH -->
+<div class="pack-card">
+  <div class="pack-name">3 Months Pack</div>
+  <div class="pack-desc">Complete Transformation</div>
+
+  <div class="old-price">₹2697</div>
+  <div class="price">₹1399</div>
+  <div class="save">Save ₹1298</div>
+
+  <ul class="features">
+<li>✔ 90 Tablets Complete Plan</li>
+<li>✔ Deep Gut & Hormone Support</li>
+<li>✔ Recommended Duration</li>  </ul>
+ <div class="hero-buttons">
+  <button class="btn-three"
+onclick="window.open('https://www.jalpaniwellness.com/product-page/sakhi-60-reset-3-month-pack','_blank')">
+   Buy Three Month
+</button></div>
+</div>
+
+</div>
+</section>
+       <!-- effervescent-section-->
+<section class="effervescent-section">
+
+  <h2>Watch SAKHI-60 Reset Activate</h2>
+  <p>Drop • Fizz • Reset Your Gut</p>
+
+  <div class="glass">
+      <div class="water"></div>
+
+      <!-- Tablet -->
+      <div class="tablet"></div>
+
+      <!-- bubbles -->
+      <span class="bubble b1"></span>
+      <span class="bubble b2"></span>
+      <span class="bubble b3"></span>
+      <span class="bubble b4"></span>
+      <span class="bubble b5"></span>
+    <span class="bubble b6"></span>
+      <span class="bubble b7"></span>
+      <span class="bubble b8"></span>
+      <span class="bubble b9"></span>
+      <span class="bubble b10"></span>
+  </div>
+
+</section>
+
+
+<!-- ================= CONVERSION BOOSTER ================= -->
+
+<section class="conversion-booster">
+
+<h2>Why Women Are Switching to Effervescent Wellness Tablets</h2>
+
+<div class="booster-grid">
+
+<div class="booster-card">
+<h3>⚡ Faster Absorption</h3>
+<p>
+Effervescent technology dissolves in water, helping nutrients absorb 
+faster than traditional tablets — supporting quicker gut comfort 
+and energy activation.
+</p>
+</div>
+
+<div class="booster-card">
+<h3>🌿 Gut Reset + Craving Control</h3>
+<p>
+Designed with prebiotic fiber, digestive herbs, and metabolic 
+support nutrients to help reduce bloating, cravings, and sluggish digestion.
+</p>
+</div>
+
+<div class="booster-card">
+<h3>💧 Hydration + Detox Support</h3>
+<p>
+Transforms plain water into a functional wellness drink that 
+supports microbiome balance and daily detox processes.
+</p>
+</div>
+
+<div class="booster-card">
+<h3>😌 Stress & Hormone Balance</h3>
+<p>
+Magnesium and Ashwagandha help calm stress pathways — an important 
+factor in PCOS, cravings, and hormonal imbalance.
+</p>
+</div>
+
+</div>
+
+<div class="booster-highlight">
+⭐ 87% women reported lighter digestion & reduced cravings within 14 days*
+</div>
+
+<div class="booster-cta">
+<button onclick="window.scrollTo({top:0,behavior:'smooth'})">
+Start Your Reset Today →
+</button>
+</div>
+
+</section>
+    <!-- SCIENCE COMPARISON -->
+<section class="science-section">
+
+<h2>Why Effervescent Works Faster Than Regular Tablets</h2>
+<p class="science-sub">
+Advanced absorption technology for quicker gut activation & better results
+</p>
+
+<div class="science-grid">
+
+<!-- Regular Tablet -->
+<div class="compare-card old reveal">
+<h3>❌ Regular Tablets</h3>
+
+<ul>
+<li>Needs stomach breakdown</li>
+<li>Slow nutrient release</li>
+<li>Lower absorption rate</li>
+<li>May cause heaviness</li>
+<li>Takes 45–90 minutes to activate</li>
+</ul>
+
+<div class="absorption-bar slow">
+<span>Absorption Speed: 40%</span>
+</div>
+</div>
+
+<!-- Effervescent -->
+<div class="compare-card new reveal">
+<h3>✅ SAKHI-60 Reset Effervescent</h3>
+
+<ul>
+<li>Pre-dissolved nutrients</li>
+<li>Immediate gut availability</li>
+<li>Higher bioavailability</li>
+<li>Gentle on digestion</li>
+<li>Starts working in minutes</li>
+</ul>
+
+<div class="absorption-bar fast">
+<span>Absorption Speed: 90%</span>
+</div>
+</div>
+
+</div>
+
+</section>
+<!-- full image 1-->
+
+ <h1 style="color:#c7189b;font-size:25px;text-align:center;">
+Restore Gut Balance Daily — Light Digestion, Calm Hormones & Better Energy with SAKHI-60 RESET
+    </h1>
+  <section style=" display: grid;
+  grid-template-columns:(1fr);
+  width:100%;
+  margin:10px;
+  padding:10px;
+  line-height:0; /* removes bottom gap */
+  overflow:hidden;
+"> 
+       <img 
+src="https://static.wixstatic.com/media/1dd299_418c6eee93254d2098461485ff48641c~mv2.png"
+style="width:100%;max-width:850px;height:auto;display:block;margin:auto;"
+alt="Sakhi-60 Drink Lifestyle"> 
+    
+</section>
+    
+
+<!-- Common Women Health Problems -->
+<section class="women-health">
+  <h2>Common Women Health Problems</h2>
+  <div class="layout">
+
+    <div class="content">
+<div class="card">Bloating & Gas <br> पेट फूलना</div>
+<div class="card">Slow Digestion <br> कमजोर पाचन</div>
+<div class="card">Hormonal Stress <br> हार्मोन तनाव</div>
+<div class="card">Sugar Cravings <br> मीठा खाने की इच्छा</div>
+<div class="card">Gut Imbalance <br> आंत स्वास्थ्य समस्या</div>
+<div class="card">Low Energy <br> थकान</div>
+   
+</div>
+    <!-- RIGHT -->
+    <div class="image">
+      <!-- <img src="https://static.wixstatic.com/media/1dd299_53a7f5241d2748a187dc68dbacb187b9~mv2.png" alt="Women Health Issues"> -->
+       <img src="https://static.wixstatic.com/media/1dd299_5ab5edfc0ceb4aa68781cf5a7a65c737~mv2.jpg" alt="Women Health Issues">
+    </div>
+
+  </div>
+</section>
+
+  <!-- INGREDIENTS -->
+<!-- INGREDIENTS -->
+<section class="ingredients-wrap">
+
+<h2>Active Functional Ingredients</h2>
+<p class="sub-head">Gut Reset • Craving Control • Bloating Relief • Hormone Balance</p>
+
+<div class="hex-grid">
+
+<!-- INULIN -->
+<div class="hex-card">
+<img src="https://static.wixstatic.com/media/1dd299_1b94e064d9f34ebba28e2d5eec70ad55~mv2.png">
+<h3>Inulin (Prebiotic Fiber)</h3>
+<p>Feeds good gut bacteria, improves digestion and supports microbiome balance.</p>
+</div>
+
+<!-- TRIPHALA -->
+<div class="hex-card">
+<img src="https://static.wixstatic.com/media/1dd299_b5956f59b18940f3845a48b3b637e79c~mv2.jpg">
+<h3>Triphala Extract</h3>
+<p>Traditional Ayurvedic detox blend supporting gentle gut cleansing.</p>
+</div>
+
+<!-- FENNEL -->
+<div class="hex-card">
+<img src="https://static.wixstatic.com/media/1dd299_21a8a0d79e824159ad09b06e43213c52~mv2.png">
+<h3>Fennel Extract</h3>
+<p>Reduces gas, acidity and bloating for comfortable digestion.</p>
+</div>
+
+<!-- CINNAMON -->
+<div class="hex-card">
+<img src="https://static.wixstatic.com/media/1dd299_d69faf0bc6b44359a0f81ddf5331a7b6~mv2.png">
+<h3>Cinnamon Extract</h3>
+<p>Helps manage cravings and supports healthy glucose metabolism.</p>
+</div>
+
+<!-- GYMNEMA -->
+<div class="hex-card">
+<img src="https://static.wixstatic.com/media/1dd299_b89928c1b9b2469c80dbb6febdae70ec~mv2.png">
+<h3>Gymnema Extract</h3>
+<p>Known as the “sugar destroyer,” helps reduce sweet cravings.</p>
+</div>
+
+<!-- CHROMIUM -->
+<div class="hex-card">
+<img src="https://static.wixstatic.com/media/1dd299_1b94e064d9f34ebba28e2d5eec70ad55~mv2.png">
+<h3>Chromium Picolinate</h3>
+<p>Supports insulin sensitivity and stabilizes energy levels.</p>
+</div>
+
+<!-- GINGER -->
+<div class="hex-card">
+<img src="https://static.wixstatic.com/media/1dd299_b5956f59b18940f3845a48b3b637e79c~mv2.jpg">
+<h3>Ginger Extract</h3>
+<p>Improves digestion and relieves heaviness after meals.</p>
+</div>
+
+<!-- PEPPERMINT -->
+<div class="hex-card">
+<img src="https://static.wixstatic.com/media/1dd299_21a8a0d79e824159ad09b06e43213c52~mv2.png">
+<h3>Peppermint Extract</h3>
+<p>Provides instant cooling relief from bloating and discomfort.</p>
+</div>
+
+<!-- MAGNESIUM -->
+<div class="hex-card">
+<img src="https://static.wixstatic.com/media/1dd299_d69faf0bc6b44359a0f81ddf5331a7b6~mv2.png">
+<h3>Magnesium Citrate</h3>
+<p>Supports relaxation, digestion and stress balance.</p>
+</div>
+
+<!-- ASHWAGANDHA -->
+<div class="hex-card">
+<img src="https://static.wixstatic.com/media/1dd299_b89928c1b9b2469c80dbb6febdae70ec~mv2.png">
+<h3>Ashwagandha Extract</h3>
+<p>Helps reduce stress hormones linked with cravings and PCOS imbalance.</p>
+</div>
+
+</div>
+</section>
+    <!-- Why Women Choose SAKHI-60 -->
+  <section class="dynamic-section">
+<h2>Why Women Choose SAKHI-60 Drink</h2>
+
+<div class="dynamic-grid">
+
+<div class="dcard">
+<h3>Metabolic First Approach</h3>
+<p>Targets root cause of PCOS — insulin resistance.</p>
+</div>
+
+<div class="dcard">
+<h3>No Pills, No Hassle</h3>
+<p>Just mix, sip and support hormones daily.</p>
+</div>
+
+<div class="dcard">
+<h3>Clean Wellness Formula</h3>
+<p>Sugar-Free | Fast Dissolving | Effervescent Technology | PCOS Friendly.</p>
+</div>
+
+</div>
+</section>
+
+<!-- HOW TO USE : SAKHI 60 -->
+<section class="howuse-section">
+
+  <h2 class="howuse-title">How To Use SAKHI-60 Drink</h2>
+
+  <div class="howuse-container">
+
+    <!-- LEFT IMAGE -->
+    <div class="howuse-image">
+      <img src="https://static.wixstatic.com/media/1dd299_b04cb6a48f1640a98600d2599bf50050~mv2.png" alt="Sakhi 60 Usage">
+    </div>
+
+    <!-- RIGHT STEPS -->
+    <div class="howuse-steps">
+
+      <div class="step">
+        <h3>Step 1</h3>
+        <p>Open one SAKHI-60 Drink sachet.</p>
+      </div>
+
+      <div class="step">
+        <h3>Step 2</h3>
+       <p>Dissolve in 150–200 ml warm water.</p>
+      </div>
+
+      <div class="step">
+        <h3>Step 3</h3>
+      <p>Stir well until fully mixed.</p>
+        
+      </div>
+       <div class="step">
+		<h3>Step 4</h3>
+		<p>Drink once daily, preferably morning before breakfast.</p>
+    </div>
+
+  </div>
+
+</section>
+
+
+ 
+   
+
+  
+<!-- SECTION -->
+<!-- DYNAMIC HORMONE SECTION -->
+<section class="dynamic-section">
+
+<p class="intro">
+<strong>
+A woman doesn’t gain weight because she is careless — she gains weight because her body is asking for balance, care and understanding.
+</strong>
+</p>
+
+<div class="dynamic-grid">
+
+<div class="dcard">
+<h3>🪑 Sitting Work</h3>
+<p>Long office hours reduce metabolism and increase fat storage around waist and thighs.</p>
+</div>
+
+<div class="dcard">
+<h3>🧍 Standing Work</h3>
+<p>Teachers, saleswomen and factory workers face hormonal stress leading to weight imbalance.</p>
+</div>
+
+<div class="dcard">
+<h3>🍳 Kitchen Work</h3>
+<p>Irregular eating, tasting food repeatedly and hormonal stress increase belly fat.</p>
+</div>
+
+<div class="dcard">
+<h3>😴 Poor Sleep</h3>
+<p>Lack of proper sleep disturbs fat-burning hormones and increases cravings.</p>
+</div>
+
+<div class="dcard">
+<h3>⚖️ Hormonal Imbalance</h3>
+<p>PCOS, thyroid, menopause and irregular periods directly cause weight gain.</p>
+</div>
+
+<div class="dcard">
+<h3>🍩 Stress Eating</h3>
+<p>Emotional stress increases sugar cravings and slows metabolism.</p>
+</div>
+
+</div>
+</section>
+
+
+
+<!-- AILMENTS & SYMPTOMS -->
+
+  
+<!-- TESTIMONIALS -->
+
+<section>
+
+<h2>Customer Love</h2>
+
+<div class="grid4">
+
+
+
+<div class="testimonial">
+
+⭐⭐⭐⭐⭐
+
+<p>My periods became regular in 2 months. Amazing product!</p>
+
+<strong>– Neha, Delhi</strong>
+
+</div>
+
+
+
+<div class="testimonial">
+
+⭐⭐⭐⭐⭐
+
+<p>Helped with acne and weight control.</p>
+
+<strong>– Pooja, Jaipur</strong>
+
+</div>
+
+
+
+<div class="testimonial">
+
+⭐⭐⭐⭐⭐
+  <!-- TRUST BAR SECTION -->
+<section class="trust-section">
+
+  <div class="trustbar">
+
+    <div class="bar">
+      <img src="https://static.wixstatic.com/media/1dd299_4bf2016a27614c0f80cc904c393cf6ae~mv2.png" alt="GMP Certified">
+      <p>✔ GMP Certified</p>
+    </div>
+
+    <div class="bar">
+      <img src="https://static.wixstatic.com/media/1dd299_08f3e90ad4dc4a64bf25d56de9f9677b~mv2.png" alt="100% Herbal">
+      <p>✔ 100% Herbal</p>
+    </div>
+
+    <div class="bar">
+      <img src="https://static.wixstatic.com/media/1dd299_04f97c4b74b44300bf93ad83c2d51aac~mv2.png" alt="No Steroids">
+      <p>✔ No Steroids</p>
+    </div>
+
+    <div class="bar">
+      <img src="https://static.wixstatic.com/media/1dd299_5e84e7502fea412f8369a0dc0475b05f~mv2.png" alt="Doctor Recommended">
+      <p>✔ Doctor Recommended</p>
+    </div>
+
+    <div class="bar">
+      <img src="https://static.wixstatic.com/media/1dd299_85609f2a3ff943778896c6e1b8288447~mv2.png" alt="Made in India">
+      <p>✔ Made in India</p>
+    </div>
+
+    <div class="bar">
+      <img src="https://static.wixstatic.com/media/1dd299_4e6668887ba54284b9287cfe684e24fe~mv2.png" alt="ISO Certified">
+      <p>✔ ISO Certified</p>
+    </div>
+
+  </div>
+
+</section>
+<!-- ===== STICKY BAR ===== -->
+<div class="sticky-bar" id="stickyBar">
+
+  <div class="sticky-content">
+
+    <!-- LEFT SIDE INFO -->
+    <div class="sticky-info">
+
+      <div class="sticky-price">₹1199</div>
+
+      <div class="sticky-mrp">₹1998</div>
+
+      <div class="sticky-save">Save ₹799 + Coupon</div>
+
+    </div>
+
+
+    <!-- RIGHT SIDE BUTTONS -->
+    <div class="sticky-actions">
+
+      <button class="sticky-cart">
+        Add to Cart
+      </button>
+
+      <button class="sticky-buy">
+        Buy Now
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+ <script>
+function changeImg(el){
+  const mainImg = document.getElementById('mainImg');
+  mainImg.src = el.src;
+
+  document.querySelectorAll('.thumb-row img')
+    .forEach(img => img.classList.remove('active'));
+
+  el.classList.add('active');
+}
+
+const cards = document.querySelectorAll(".card");
+
+cards.forEach(card => {
+
+  card.addEventListener("mousemove", e => {
+
+    const rect = card.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+
+    const centerX = rect.width / 2;
+    const centerY = rect.height / 2;
+
+    const rotateX = -(y - centerY) / 12;
+    const rotateY = (x - centerX) / 12;
+
+    card.style.transform =
+      `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.04)`;
+  });
+
+  card.addEventListener("mouseleave", () => {
+    card.style.transform =
+      "rotateX(0) rotateY(0) scale(1)";
+  });
+
+});
+
+document.querySelectorAll(".dcard").forEach(card => {
+
+  card.addEventListener("mousemove", e => {
+    const rect = card.getBoundingClientRect();
+
+    const x = ((e.clientX - rect.left) / rect.width) * 100;
+    const y = ((e.clientY - rect.top) / rect.height) * 100;
+
+    card.style.setProperty("--x", x + "%");
+    card.style.setProperty("--y", y + "%");
+  });
+
+});
+   const stickyBar = document.getElementById("stickyBar");
+
+window.addEventListener("scroll", () => {
+  if (window.scrollY > 600) {
+    stickyBar.classList.add("show");
+  } else {
+    stickyBar.classList.remove("show");
+  }
+});
+<!-- dynamic section -->
+document.querySelectorAll('.dcard').forEach(card=>{
+  card.addEventListener('mousemove', e=>{
+    const rect = card.getBoundingClientRect();
+    card.style.setProperty('--x', `${e.clientX - rect.left}px`);
+    card.style.setProperty('--y', `${e.clientY - rect.top}px`);
+  });
+});
+
+<!-- sticky -->
+     window.addEventListener("scroll", function(){
+
+  const bar = document.getElementById("stickyBar");
+
+  if(window.scrollY > 400){
+    bar.classList.add("show");
+  } else {
+    bar.classList.remove("show");
+  }
+
+});
+   
+   
+   
+ 
+const reveals = document.querySelectorAll(".reveal");
+const scienceSection = document.querySelector(".science-section");
+
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add("active");
+      scienceSection.classList.add("active");
+    }
+  });
+},{ threshold:0.35 });
+
+reveals.forEach(el => observer.observe(el));
+
+</script>
+
+  </body>
+
