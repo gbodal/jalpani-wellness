@@ -2,6 +2,7 @@
 (async()=>{
  const status=document.getElementById('product-status'),detail=document.getElementById('detail'),e=JP.esc;try{
  const slug=new URLSearchParams(location.search).get('slug');if(!slug)throw Error('Product not selected. Return to the catalogue.');
+ if(JP.resetIndex(slug)>=0){location.replace(JP.detail(slug));return;}
  const {data:p,error}=await JP.client().from('products').select(JP.fields).eq('slug',slug).eq('is_published',true).maybeSingle();
  if(error)throw error;if(!p)throw Error('This product is unavailable or has not been published.');
  document.title=p.name+' | JalPani Wellness';
