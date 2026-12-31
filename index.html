@@ -74,38 +74,6 @@
     .toast-enter {
       animation: slideUp 0.25s ease-out forwards;
     }
-    
-
-/* JALPANI FULL SCREEN WIDTH */
-html, body {
-    width: 100% !important;
-    max-width: 100% !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    overflow-x: hidden !important;
-}
-
-body {
-    min-width: 320px;
-}
-
-body .max-w-7xl {
-    width: 100% !important;
-    max-width: 100% !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
-}
-
-body section.max-w-7xl {
-    padding-left: clamp(16px, 3vw, 48px) !important;
-    padding-right: clamp(16px, 3vw, 48px) !important;
-}
-
-img {
-    max-width: 100%;
-    height: auto;
-}
-
   </style>
 </head>
 <body class="bg-cream text-gray-900 font-sans antialiased selection:bg-forest-200 selection:text-forest-900">
@@ -114,16 +82,7 @@ img {
        1. TOP ANNOUNCEMENT BAR WITH LIVE COUNTDOWN TIMER
   ========================================================== -->
   <div class="bg-forest-900 text-white text-xs sm:text-sm py-2.5 px-4 text-center relative z-50">
-    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-medium">
-      <span class="inline-flex items-center gap-1.5">
-        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-        Year End Wellness Sale Is Live!
-      </span>
-      <span id="countdown-timer" class="font-mono font-bold bg-forest-800 border border-forest-600 text-emerald-300 px-2 py-0.5 rounded-md tracking-wider">
-        05:42:18
-      </span>
-      <span class="text-forest-100">— Extra 5% OFF* + Flat 15% Cashback on Prepaid Orders!</span>
-    </div>
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-medium">JalPani Wellness · Discover our product catalogue</div>
   </div>
 
   <!-- =========================================================
@@ -198,8 +157,8 @@ img {
 
           <a href="#about" class="hover:text-forest-700 transition">About Us</a>
           <a href="#footer" class="hover:text-forest-700 transition">Help</a>
-          <a href="#featured-combo" class="inline-flex items-center gap-1.5 text-forest-700 bg-forest-50 hover:bg-forest-100 px-3.5 py-1.5 rounded-full font-semibold transition">
-            <span>Build Your Own Box</span>
+          <a href="#products" class="inline-flex items-center gap-1.5 text-forest-700 bg-forest-50 hover:bg-forest-100 px-3.5 py-1.5 rounded-full font-semibold transition">
+            <span>Explore Products</span>
           </a>
         </nav>
 
@@ -250,7 +209,7 @@ img {
       <a href="#products" onclick="setActiveTab('Hair Health'); toggleMobileMenu();" class="block px-3 py-2 rounded-lg font-medium text-gray-800 hover:bg-forest-50">Hair Health</a>
       <a href="#products" onclick="setActiveTab('Women\'s Health'); toggleMobileMenu();" class="block px-3 py-2 rounded-lg font-medium text-gray-800 hover:bg-forest-50">Women's Health</a>
       <a href="#about" onclick="toggleMobileMenu();" class="block px-3 py-2 rounded-lg font-medium text-gray-800 hover:bg-forest-50">About Us</a>
-      <a href="#featured-combo" onclick="toggleMobileMenu();" class="block px-3 py-2 rounded-lg font-semibold text-forest-800 bg-forest-50">Build Your Own Box</a>
+      <a href="#products" onclick="toggleMobileMenu();" class="block px-3 py-2 rounded-lg font-semibold text-forest-800 bg-forest-50">Explore Products</a>
     </div>
   </header>
 
@@ -280,40 +239,23 @@ img {
           </p>
 
           <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
-            <a href="#products" onclick="setActiveTab('Best Sellers')" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-forest-700 hover:bg-forest-800 text-white font-semibold shadow-lg shadow-forest-900/15 transition transform hover:-translate-y-0.5">
-              Shop Best Sellers
+            <a href="#products" onclick="setActiveTab('All')" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-forest-700 hover:bg-forest-800 text-white font-semibold shadow-lg shadow-forest-900/15 transition transform hover:-translate-y-0.5">
+              Shop Products
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7l7 7-7 7"/>
               </svg>
             </a>
-            <a href="#featured-combo" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-white hover:bg-forest-50 text-forest-800 font-semibold border border-forest-200 shadow-sm transition">
-              Build Your Own Box
+            <a href="#products" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-white hover:bg-forest-50 text-forest-800 font-semibold border border-forest-200 shadow-sm transition">
+              Explore Products
             </a>
           </div>
 
-          <!-- Mini stats -->
-          <div class="pt-4 grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0 border-t border-forest-200/70">
-            <div>
-              <p class="text-xl sm:text-2xl font-extrabold text-forest-900">6M+</p>
-              <p class="text-xs text-gray-500 font-medium">Happy Customers</p>
-            </div>
-            <div>
-              <p class="text-xl sm:text-2xl font-extrabold text-forest-900">100%</p>
-              <p class="text-xs text-gray-500 font-medium">Plant-Based</p>
-            </div>
-            <div>
-              <p class="text-xl sm:text-2xl font-extrabold text-forest-900">4.8★</p>
-              <p class="text-xs text-gray-500 font-medium">Avg. Rating</p>
-            </div>
-          </div>
         </div>
 
         <!-- Hero Botanical Product Showcase Card -->
         <div class="relative flex justify-center">
           <div class="relative w-full max-w-md bg-white rounded-3xl p-6 sm:p-8 shadow-2xl shadow-forest-900/10 border border-forest-100">
-            <div class="absolute -top-3 -right-3 bg-earth text-white text-xs font-bold px-3.5 py-1.5 rounded-full shadow-md">
-              Save up to 39%
-            </div>
+
 
             <!-- Styled Botanical Jar Trio Illustration -->
             <div class="grid grid-cols-3 gap-3 items-end bg-gradient-to-b from-forest-50 to-sage rounded-2xl p-5 pt-8 mb-5 border border-forest-100">
@@ -351,8 +293,8 @@ img {
 
             <div class="flex items-center justify-between">
               <div>
-                <p class="text-xs font-semibold text-forest-600 uppercase tracking-wider">Bestselling Ritual</p>
-                <p class="text-base font-bold text-gray-900">Daily Plant Wellness Trio</p>
+                <p class="text-xs font-semibold text-forest-600 uppercase tracking-wider">Explore Wellness</p>
+                <p class="text-base font-bold text-gray-900">Daily Plant Wellness</p>
               </div>
               <a href="#products" class="text-xs font-bold text-forest-700 bg-forest-50 hover:bg-forest-100 px-3.5 py-2 rounded-xl transition">
                 Explore →
@@ -402,7 +344,7 @@ img {
         <span class="text-xs font-bold uppercase tracking-widest text-forest-600">Clean Botanical Formulas</span>
         <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-forest-900 mt-1">Our Products</h2>
       </div>
-      <p id="product-count-label" class="text-sm text-gray-500 font-medium">Showing 10 products</p>
+      <p id="product-count-label" class="text-sm text-gray-500 font-medium">Loading catalogue…</p>
     </div>
 
     <!-- Filter Tabs -->
@@ -428,145 +370,12 @@ img {
   <!-- =========================================================
        7. FEATURED COMBO SPOTLIGHT
   ========================================================== -->
-  <section id="featured-combo" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 md:pb-24">
-    <div class="bg-gradient-to-br from-forest-900 via-forest-800 to-forest-900 rounded-3xl overflow-hidden shadow-2xl border border-forest-700">
-      <div class="grid lg:grid-cols-2 gap-8 items-center p-7 sm:p-10 lg:p-14">
-        <div class="space-y-5 text-white">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-200 text-xs font-bold uppercase tracking-wider">
-            Featured Wellness Combo • Save ₹1,343
-          </div>
-          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold leading-tight">
-            ACV Moringa For Craving Control
-          </h2>
-          <p class="text-forest-100 text-sm sm:text-base leading-relaxed max-w-lg">
-            A powerful daily synergy of organic Apple Cider Vinegar with "The Mother" and nutrient-dense Himalayan Moringa leaf extract. Designed to curb sugar cravings, support healthy metabolism, and boost natural energy.
-          </p>
-          <ul class="space-y-2 text-sm text-emerald-100">
-            <li class="flex items-center gap-2">
-              <svg class="w-4 h-4 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-              Reduces midday cravings &amp; supports gut balance
-            </li>
-            <li class="flex items-center gap-2">
-              <svg class="w-4 h-4 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-              100% Plant-Based, No Added Sugar or Preservatives
-            </li>
-          </ul>
-          <div class="flex flex-wrap items-baseline gap-3 pt-2">
-            <span class="text-3xl font-extrabold text-white">₹2,089</span>
-            <span class="text-lg text-forest-300 line-through">₹3,432</span>
-            <span class="text-xs font-bold bg-earth text-white px-2.5 py-1 rounded-full">39% OFF</span>
-          </div>
-          <div class="pt-2">
-            <button onclick="addToCartById('acv-moringa')" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-forest-950 font-bold shadow-lg transition transform hover:-translate-y-0.5">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
-              Quick Add Combo to Cart
-            </button>
-          </div>
-        </div>
-
-        <!-- Combo Visual Mockup -->
-        <div class="flex justify-center">
-          <div class="relative w-full max-w-sm bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-8 flex items-center justify-center gap-5">
-            <div class="flex flex-col items-center">
-              <div class="w-16 h-4 bg-emerald-950 rounded-t-md"></div>
-              <div class="w-24 h-36 rounded-xl bg-gradient-to-b from-emerald-500 to-forest-800 shadow-2xl flex flex-col items-center justify-center p-2 text-center border border-emerald-300/40">
-                <span class="text-[9px] font-bold text-emerald-100 uppercase tracking-widest">Jalpani</span>
-                <span class="text-xs font-extrabold text-white mt-1 leading-tight">Organic ACV</span>
-                <span class="text-[9px] text-emerald-200 mt-1">With Mother</span>
-              </div>
-            </div>
-            <span class="text-2xl font-bold text-emerald-300">+</span>
-            <div class="flex flex-col items-center">
-              <div class="w-16 h-4 bg-lime-950 rounded-t-md"></div>
-              <div class="w-24 h-36 rounded-xl bg-gradient-to-b from-lime-600 to-forest-800 shadow-2xl flex flex-col items-center justify-center p-2 text-center border border-lime-300/40">
-                <span class="text-[9px] font-bold text-lime-100 uppercase tracking-widest">Jalpani</span>
-                <span class="text-xs font-extrabold text-white mt-1 leading-tight">Moringa Leaf</span>
-                <span class="text-[9px] text-lime-200 mt-1">Pure Extract</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <section id="featured-combo" class="hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 md:pb-24"></section>
 
   <!-- =========================================================
        6. "LOVED & TRUSTED BY MILLIONS" SOCIAL PROOF SECTION
   ========================================================== -->
-  <section id="about" class="bg-white border-y border-gray-100 py-16 md:py-24">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-2xl mx-auto mb-12">
-        <div class="inline-flex flex-col items-center justify-center px-8 py-4 rounded-3xl bg-forest-50 border border-forest-200 mb-5">
-          <span class="text-4xl sm:text-5xl font-extrabold text-forest-800 tracking-tight">6M+</span>
-          <span class="text-xs sm:text-sm font-semibold text-forest-700 mt-1">Trusted by Millions of Happy Customers &amp; Counting</span>
-        </div>
-        <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-forest-900">Loved &amp; Trusted By Millions</h2>
-        <p class="text-gray-600 mt-2 text-sm sm:text-base">Real wellness stories from our community across India using Jalpani herbal formulas every day.</p>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-6">
-        <!-- Review 1 -->
-        <div class="bg-cream rounded-2xl p-6 border border-forest-100 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex text-amber-400 text-sm">★★★★★</div>
-              <span class="text-[11px] font-semibold text-forest-700 bg-forest-100 px-2.5 py-0.5 rounded-full">✓ Verified Buyer</span>
-            </div>
-            <p class="text-sm text-gray-700 leading-relaxed">
-              "The ACV Moringa combo genuinely helped curb my evening tea-time sugar cravings within two weeks. Love that it's completely plant-based and gentle on my stomach."
-            </p>
-          </div>
-          <div class="mt-5 pt-4 border-t border-gray-200/70 flex items-center gap-3">
-            <div class="w-9 h-9 rounded-full bg-forest-700 text-white font-bold text-xs flex items-center justify-center">PK</div>
-            <div>
-              <p class="text-sm font-bold text-gray-900">Priya Kulkarni</p>
-              <p class="text-xs text-gray-500">Pune • ACV Moringa Combo</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Review 2 -->
-        <div class="bg-cream rounded-2xl p-6 border border-forest-100 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex text-amber-400 text-sm">★★★★★</div>
-              <span class="text-[11px] font-semibold text-forest-700 bg-forest-100 px-2.5 py-0.5 rounded-full">✓ Verified Buyer</span>
-            </div>
-            <p class="text-sm text-gray-700 leading-relaxed">
-              "I switched from synthetic fat burners to Jalpani's 2000MG Herbal L-Carnitine in Cocoa Orange. No jitters at all, clean energy for my morning workouts, and tastes amazing!"
-            </p>
-          </div>
-          <div class="mt-5 pt-4 border-t border-gray-200/70 flex items-center gap-3">
-            <div class="w-9 h-9 rounded-full bg-emerald-700 text-white font-bold text-xs flex items-center justify-center">RS</div>
-            <div>
-              <p class="text-sm font-bold text-gray-900">Rohan Sharma</p>
-              <p class="text-xs text-gray-500">Chandigarh • Herbal L-Carnitine</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Review 3 -->
-        <div class="bg-cream rounded-2xl p-6 border border-forest-100 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex text-amber-400 text-sm">★★★★★</div>
-              <span class="text-[11px] font-semibold text-forest-700 bg-forest-100 px-2.5 py-0.5 rounded-full">✓ Verified Buyer</span>
-            </div>
-            <p class="text-sm text-gray-700 leading-relaxed">
-              "Acne Care + Milk Thistle calmed my hormonal breakouts so noticeably in just one month. Finally a herbal skincare supplement that actually delivers what it promises."
-            </p>
-          </div>
-          <div class="mt-5 pt-4 border-t border-gray-200/70 flex items-center gap-3">
-            <div class="w-9 h-9 rounded-full bg-teal-700 text-white font-bold text-xs flex items-center justify-center">AN</div>
-            <div>
-              <p class="text-sm font-bold text-gray-900">Ananya Nair</p>
-              <p class="text-xs text-gray-500">Bengaluru • Acne Care + Milk Thistle</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <section id="about" class="bg-white border-y border-gray-100 py-16"><div class="max-w-4xl mx-auto px-5 text-center"><h2 class="text-3xl font-extrabold text-forest-900">About JalPani Wellness</h2><p class="mt-3 text-gray-600">Explore our wellness products and their individual ingredient and usage information. For product enquiries, contact <a class="font-semibold text-forest-800 underline" href="mailto:jalpaniwellness@gmail.com">jalpaniwellness@gmail.com</a>.</p></div></section>
 
   <!-- =========================================================
        8. NEWSLETTER SIGNUP SECTION
@@ -575,7 +384,7 @@ img {
     <div class="max-w-3xl mx-auto px-4 sm:px-6 text-center">
       <h2 class="text-2xl sm:text-3xl font-extrabold text-forest-900">Get Latest Updates</h2>
       <p class="text-sm sm:text-base text-gray-600 mt-2">
-        Get early access to new products, giveaways &amp; insider-only deals
+        Newsletter registration will be enabled later.
       </p>
 
       <form id="newsletter-form" class="mt-6 flex flex-col sm:flex-row gap-3 max-w-lg mx-auto">
@@ -700,7 +509,7 @@ img {
 
     <!-- Free Shipping Progress Bar -->
     <div id="free-shipping-bar" class="px-5 py-2.5 bg-emerald-50 border-b border-emerald-100 text-xs font-semibold text-forest-800 text-center">
-      Add ₹999 more for FREE Express Shipping!
+      Checkout is not yet enabled.
     </div>
 
     <!-- Cart Items Container -->
@@ -719,7 +528,7 @@ img {
         <span id="cart-subtotal" class="font-extrabold text-xl text-forest-900">₹0</span>
       </div>
       <button id="checkout-btn" class="w-full py-3.5 rounded-xl bg-forest-700 hover:bg-forest-800 text-white font-bold shadow-lg transition">
-        Proceed to Checkout
+        Checkout information
       </button>
     </div>
   </aside>
@@ -732,12 +541,12 @@ img {
           <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
         </svg>
       </div>
-      <h3 class="text-xl font-extrabold text-forest-900">Order Placed Successfully!</h3>
+      <h3 class="text-xl font-extrabold text-forest-900">Checkout not yet available</h3>
       <p class="text-sm text-gray-600 mt-2">
-        Thank you for choosing <span class="font-semibold text-forest-800">Jalpani Wellness</span>. This is a demo checkout confirmation — your total was <span id="modal-order-total" class="font-bold text-forest-900">₹0</span>.
+        Thank you for choosing <span class="font-semibold text-forest-800">Jalpani Wellness</span>. No order has been placed and no payment has been taken.
       </p>
       <p class="text-xs text-gray-500 mt-3 leading-relaxed">
-        Questions about your order? Call <a href="tel:+917009230432" class="font-semibold text-forest-700 hover:underline">+91 70092 30432</a> or email <a href="mailto:jalpaniwellness@gmail.com" class="font-semibold text-forest-700 hover:underline">jalpaniwellness@gmail.com</a>.
+        Product questions? Call <a href="tel:+917009230432" class="font-semibold text-forest-700 hover:underline">+91 70092 30432</a> or email <a href="mailto:jalpaniwellness@gmail.com" class="font-semibold text-forest-700 hover:underline">jalpaniwellness@gmail.com</a>.
       </p>
       <button id="close-modal-btn" class="mt-6 w-full py-3 rounded-xl bg-forest-700 hover:bg-forest-800 text-white font-semibold transition">
         Continue Shopping
@@ -751,568 +560,8 @@ img {
   <!-- =========================================================
        JAVASCRIPT: DATA, RENDERING, CART, TIMER & INTERACTIVITY
   ========================================================== -->
-  <script>
-    // Product Catalog Data
-    const products = [
-      {
-        id: 'l-carnitine',
-        name: '2000MG Herbal L-Carnitine',
-        subtitle: 'Helps Convert Fat Into Energy',
-        price: 1597,
-        mrp: 1647,
-        save: 50,
-        rating: 4.9,
-        reviews: 412,
-        categories: ['All', 'Best Sellers', 'Fitness'],
-        variants: ['Cocoa Orange', 'Berry Blast'],
-        gradient: 'from-orange-500 to-amber-700',
-        label: 'L-CARNITINE',
-        tag: 'Best Seller'
-      },
-      {
-        id: 'fat-metabolism',
-        name: 'Daily Fat Metabolism + Plant Fibre',
-        subtitle: 'Supports Active Metabolism & Gut Health',
-        price: 2189,
-        mrp: 2599,
-        save: 410,
-        rating: 4.8,
-        reviews: 289,
-        categories: ['All', 'Fitness', 'New Launches'],
-        variants: ['Classic Herbal'],
-        gradient: 'from-emerald-600 to-forest-800',
-        label: 'FAT METABOLISM',
-        tag: 'New Launch'
-      },
-      {
-        id: 'acne-care',
-        name: 'Acne Care + Milk Thistle',
-        subtitle: 'Clears Breakouts & Detoxifies Skin',
-        price: 1269,
-        mrp: 1799,
-        save: 530,
-        rating: 4.9,
-        reviews: 634,
-        categories: ['All', 'Best Sellers', 'Skin Health'],
-        variants: ['60 Capsules'],
-        gradient: 'from-teal-500 to-emerald-800',
-        label: 'ACNE CARE',
-        tag: 'Top Rated'
-      },
-      {
-        id: 'spot-corrector',
-        name: 'Herbal Spot Corrector',
-        subtitle: 'Starts Acting in 24 Hours',
-        price: 659,
-        mrp: 899,
-        save: 240,
-        rating: 4.8,
-        reviews: 521,
-        categories: ['All', 'New Launches', 'Skin Health'],
-        variants: ['15ml Gel'],
-        gradient: 'from-lime-600 to-forest-700',
-        label: 'SPOT CORRECTOR',
-        tag: 'Fast Acting'
-      },
-      {
-        id: 'gluta-serum',
-        name: 'Gluta Botanical Brightening Serum',
-        subtitle: 'Even Skin Tone & Natural Radiance',
-        price: 879,
-        mrp: 1299,
-        save: 420,
-        rating: 4.9,
-        reviews: 398,
-        categories: ['All', 'Skin Health', 'Best Sellers'],
-        variants: ['30ml Dropper'],
-        gradient: 'from-amber-400 to-orange-600',
-        label: 'GLUTA SERUM',
-        tag: 'Best Seller'
-      },
-      {
-        id: 'acv-moringa',
-        name: 'ACV Moringa For Craving Control',
-        subtitle: 'Organic ACV + Himalayan Moringa Combo',
-        price: 2089,
-        mrp: 3432,
-        save: 1343,
-        rating: 5.0,
-        reviews: 912,
-        categories: ['All', 'Best Sellers', 'Fitness', "Women's Health"],
-        variants: ['Combo Pack'],
-        gradient: 'from-forest-600 to-forest-900',
-        label: 'ACV + MORINGA',
-        tag: 'Save 39%'
-      },
-      {
-        id: 'plant-protein',
-        name: 'Plant Protein & Superfoods Blend',
-        subtitle: '24g Clean Vegan Protein + Herbs',
-        price: 1899,
-        mrp: 2499,
-        save: 600,
-        rating: 4.9,
-        reviews: 780,
-        categories: ['All', 'Best Sellers', 'Fitness'],
-        variants: ['Rich Chocolate', 'Vanilla Bean'],
-        gradient: 'from-stone-600 to-forest-900',
-        label: 'PLANT PROTEIN',
-        tag: 'Best Seller'
-      },
-      {
-        id: 'herbal-biotin',
-        name: 'Herbal Biotin & Hair Growth Complex',
-        subtitle: '10,000mcg Plant Biotin from Sesbania',
-        price: 999,
-        mrp: 1399,
-        save: 400,
-        rating: 4.8,
-        reviews: 540,
-        categories: ['All', 'Best Sellers', 'Hair Health'],
-        variants: ['Mixed Berry', 'Unflavoured'],
-        gradient: 'from-rose-500 to-amber-700',
-        label: 'HERBAL BIOTIN',
-        tag: 'Customer Fav'
-      },
-      {
-        id: 'womens-balance',
-        name: "Women's Hormonal Balance & Ashwagandha",
-        subtitle: 'Supports Cycle Harmony & Calm Mood',
-        price: 1149,
-        mrp: 1599,
-        save: 450,
-        rating: 4.9,
-        reviews: 465,
-        categories: ['All', 'New Launches', "Women's Health"],
-        variants: ['60 Veg Caps'],
-        gradient: 'from-emerald-500 to-teal-800',
-        label: 'ASHWAGANDHA',
-        tag: 'New Launch'
-      },
-      {
-        id: 'daily-multi',
-        name: 'Daily Herbal Multivitamin',
-        subtitle: '23+ Essential Vitamins & Botanicals',
-        price: 799,
-        mrp: 1099,
-        save: 300,
-        rating: 4.8,
-        reviews: 615,
-        categories: ['All', 'Multivitamins', 'Best Sellers'],
-        variants: ['60 Tablets'],
-        gradient: 'from-green-600 to-forest-800',
-        label: 'MULTIVITAMIN',
-        tag: 'Everyday Essential'
-      },
-      {
-        id: 'sakhi-60-reset',
-        name: 'SAKHI-60 RESET Gut Detox Effervescent Tablets',
-        subtitle: 'A convenient daily effervescent blend for gut wellness support.',
-        price: null,
-        mrp: null,
-        save: 0,
-        rating: null,
-        reviews: null,
-        categories: ['All', 'New Launches', "Women's Health"],
-        variants: ['Effervescent Tube'],
-        gradient: 'from-teal-500 to-forest-800',
-        label: 'SAKHI-60 RESET',
-        tag: 'New Launch',
-        productUrl: './sakhi-60-reset.html'
-      }
-    ];
-
-    const tabs = ['All', 'New Launches', 'Best Sellers', 'Fitness', 'Skin Health', 'Hair Health', "Women's Health", 'Multivitamins'];
-
-    let activeTab = 'All';
-    let searchQuery = '';
-    const selectedVariants = {};
-    let cart = [];
-
-    // Initialize default variants
-    products.forEach(p => {
-      selectedVariants[p.id] = p.variants[0];
-    });
-
-    // Format INR
-    const formatINR = (num) => '₹' + num.toLocaleString('en-IN');
-
-    // Render Filter Tabs
-    function renderTabs() {
-      const container = document.getElementById('filter-tabs');
-      container.innerHTML = tabs.map(tab => {
-        const isActive = tab === activeTab;
-        const safeTab = tab.replace(/'/g, "\\'");
-        return `
-          <button
-            onclick="setActiveTab('${safeTab}')"
-            class="whitespace-nowrap px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition border ${
-              isActive
-                ? 'bg-forest-800 text-white border-forest-800 shadow-sm'
-                : 'bg-white text-gray-700 border-gray-200 hover:border-forest-400 hover:text-forest-800'
-            }"
-          >
-            ${tab}
-          </button>
-        `;
-      }).join('');
-    }
-
-    function setActiveTab(tab) {
-      activeTab = tab;
-      renderTabs();
-      renderProducts();
-    }
-
-    function selectVariant(productId, variant) {
-      selectedVariants[productId] = variant;
-      renderProducts();
-    }
-
-    function resetFilters() {
-      activeTab = 'All';
-      searchQuery = '';
-      const searchInput = document.getElementById('search-input');
-      if (searchInput) searchInput.value = '';
-      document.getElementById('search-clear-btn').classList.add('hidden');
-      renderTabs();
-      renderProducts();
-    }
-
-    // Render Product Cards
-    function renderProducts() {
-      const grid = document.getElementById('product-grid');
-      const noState = document.getElementById('no-products-state');
-      const countLabel = document.getElementById('product-count-label');
-
-      const filtered = products.filter(p => {
-        const matchesTab = p.categories.includes(activeTab);
-        const q = searchQuery.trim().toLowerCase();
-        const matchesSearch = !q ||
-          p.name.toLowerCase().includes(q) ||
-          p.subtitle.toLowerCase().includes(q) ||
-          p.categories.some(c => c.toLowerCase().includes(q));
-        return matchesTab && matchesSearch;
-      });
-
-      countLabel.textContent = `Showing ${filtered.length} product${filtered.length === 1 ? '' : 's'}`;
-
-      if (filtered.length === 0) {
-        grid.classList.add('hidden');
-        noState.classList.remove('hidden');
-        return;
-      }
-
-      grid.classList.remove('hidden');
-      noState.classList.add('hidden');
-
-      grid.innerHTML = filtered.map(p => {
-        const currentVariant = selectedVariants[p.id];
-        return `
-          <div class="bg-white rounded-2xl border border-gray-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col overflow-hidden group">
-            <!-- Botanical Packaging Mockup -->
-            <div class="relative bg-gradient-to-br from-forest-50 to-sage p-6 pt-8 flex items-center justify-center border-b border-gray-100">
-              <span class="absolute top-3 left-3 bg-white/90 text-forest-800 text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow-sm">
-                ${p.tag}
-              </span>
-              <span class="absolute top-3 right-3 bg-earth text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow-sm">
-                Save ${formatINR(p.save)}
-              </span>
-
-              <!-- Styled Bottle/Jar Mockup -->
-              <div class="flex flex-col items-center transform group-hover:scale-105 transition duration-300">
-                <div class="w-16 h-3.5 bg-forest-950 rounded-t-md shadow-inner"></div>
-                <div class="w-28 h-36 rounded-xl bg-gradient-to-b ${p.gradient} shadow-lg flex flex-col items-center justify-center p-3 text-center border border-white/20">
-                  <svg class="w-4 h-4 text-white/80 mb-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
-                  </svg>
-                  <span class="text-[8px] font-bold text-white/80 tracking-[0.2em] uppercase">Jalpani</span>
-                  <span class="text-[11px] font-extrabold text-white leading-tight mt-1">${p.label}</span>
-                  <span class="mt-2 w-10 h-0.5 bg-white/50 rounded"></span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Card Body -->
-            <div class="p-4 flex-1 flex flex-col">
-              <!-- Rating (shown only when verified rating data exists) -->
-              ${p.rating != null && p.reviews != null ? `
-                <div class="flex items-center gap-1.5 text-xs mb-1.5">
-                  <span class="inline-flex items-center gap-0.5 font-bold text-forest-800 bg-forest-50 px-1.5 py-0.5 rounded">
-                    ${p.rating.toFixed(1)} <span class="text-amber-500">★</span>
-                  </span>
-                  <span class="text-gray-400">(${p.reviews})</span>
-                </div>
-              ` : ''}
-
-              <h3 class="font-bold text-gray-900 text-sm sm:text-base leading-snug">${p.name}</h3>
-              <p class="text-xs text-gray-500 mt-1 line-clamp-2">${p.subtitle}</p>
-
-              <!-- Variant Pills -->
-              <div class="flex flex-wrap gap-1.5 mt-3">
-                ${p.variants.map(v => `
-                  <button
-                    onclick="selectVariant('${p.id}', '${v}')"
-                    class="text-[11px] font-semibold px-2.5 py-1 rounded-full border transition ${
-                      v === currentVariant
-                        ? 'bg-forest-100 border-forest-500 text-forest-900'
-                        : 'bg-gray-50 border-gray-200 text-gray-600 hover:border-forest-300'
-                    }"
-                  >
-                    ${v}
-                  </button>
-                `).join('')}
-              </div>
-
-              <!-- Price & CTA -->
-              <div class="mt-auto pt-4">
-                ${p.productUrl ? `
-                  <a href="${p.productUrl}"
-                     class="w-full py-2.5 rounded-xl bg-forest-700 hover:bg-forest-800 active:scale-[0.99] text-white text-sm font-bold shadow-sm transition flex items-center justify-center gap-2">
-                    View Product <span aria-hidden="true">→</span>
-                  </a>
-                ` : `
-                  <div class="flex items-baseline gap-2 mb-3">
-                    <span class="text-lg font-extrabold text-forest-900">${formatINR(p.price)}</span>
-                    <span class="text-xs text-gray-400 line-through">${formatINR(p.mrp)}</span>
-                  </div>
-                  <button
-                    onclick="addToCartById('${p.id}')"
-                    class="w-full py-2.5 rounded-xl bg-forest-700 hover:bg-forest-800 active:scale-[0.99] text-white text-sm font-bold shadow-sm transition flex items-center justify-center gap-2"
-                  >
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
-                    </svg>
-                    Add to Cart
-                  </button>
-                `}
-              </div>
-            </div>
-          </div>
-        `;
-      }).join('');
-    }
-
-    // Cart Functions
-    function addToCartById(productId) {
-      const product = products.find(p => p.id === productId);
-      if (!product) return;
-      const variant = selectedVariants[productId] || product.variants[0];
-      const key = `${productId}__${variant}`;
-      const existing = cart.find(item => item.key === key);
-
-      if (existing) {
-        existing.qty += 1;
-      } else {
-        cart.push({
-          key,
-          id: product.id,
-          name: product.name,
-          variant,
-          price: product.price,
-          mrp: product.mrp,
-          gradient: product.gradient,
-          label: product.label,
-          qty: 1
-        });
-      }
-
-      updateCartUI();
-      showToast(`Added "${product.name}" to cart`);
-      openCart();
-    }
-
-    function updateQty(key, delta) {
-      const item = cart.find(i => i.key === key);
-      if (!item) return;
-      item.qty += delta;
-      if (item.qty <= 0) {
-        cart = cart.filter(i => i.key !== key);
-      }
-      updateCartUI();
-    }
-
-    function removeItem(key) {
-      cart = cart.filter(i => i.key !== key);
-      updateCartUI();
-    }
-
-    function updateCartUI() {
-      const totalItems = cart.reduce((sum, i) => sum + i.qty, 0);
-      const subtotal = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
-      const totalMrp = cart.reduce((sum, i) => sum + i.mrp * i.qty, 0);
-      const savings = totalMrp - subtotal;
-
-      document.getElementById('cart-badge').textContent = totalItems;
-      document.getElementById('cart-drawer-count').textContent = totalItems;
-
-      const container = document.getElementById('cart-items-container');
-      const footer = document.getElementById('cart-footer');
-      const freeShippingBar = document.getElementById('free-shipping-bar');
-
-      const freeShipThreshold = 999;
-      if (subtotal >= freeShipThreshold) {
-        freeShippingBar.textContent = '🎉 Yay! You unlocked FREE Express Shipping!';
-        freeShippingBar.className = 'px-5 py-2.5 bg-emerald-100 border-b border-emerald-200 text-xs font-bold text-forest-900 text-center';
-      } else {
-        const diff = freeShipThreshold - subtotal;
-        freeShippingBar.textContent = `Add ${formatINR(diff)} more for FREE Express Shipping!`;
-        freeShippingBar.className = 'px-5 py-2.5 bg-emerald-50 border-b border-emerald-100 text-xs font-semibold text-forest-800 text-center';
-      }
-
-      if (cart.length === 0) {
-        footer.classList.add('hidden');
-        container.innerHTML = `
-          <div class="h-full flex flex-col items-center justify-center text-center py-12 px-4">
-            <div class="w-16 h-16 rounded-full bg-forest-50 flex items-center justify-center mb-4">
-              <svg class="w-8 h-8 text-forest-400" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
-              </svg>
-            </div>
-            <p class="font-bold text-gray-800 text-base">Your cart is empty</p>
-            <p class="text-sm text-gray-500 mt-1 max-w-xs">
-              Looks like you haven't added anything yet, let's get you started!
-            </p>
-            <button onclick="closeCart()" class="mt-5 px-5 py-2.5 rounded-xl bg-forest-700 text-white text-sm font-semibold hover:bg-forest-800 transition">
-              Explore Products
-            </button>
-          </div>
-        `;
-        return;
-      }
-
-      footer.classList.remove('hidden');
-      document.getElementById('cart-subtotal').textContent = formatINR(subtotal);
-      document.getElementById('cart-savings').textContent = `-${formatINR(savings)}`;
-
-      container.innerHTML = cart.map(item => `
-        <div class="flex gap-3.5 p-3 rounded-2xl border border-gray-200 bg-white">
-          <div class="w-16 h-20 rounded-xl bg-gradient-to-b ${item.gradient} flex-shrink-0 flex items-center justify-center p-1 text-center shadow-sm">
-            <span class="text-[8px] font-extrabold text-white leading-tight">${item.label}</span>
-          </div>
-          <div class="flex-1 min-w-0">
-            <div class="flex items-start justify-between gap-2">
-              <h4 class="text-sm font-bold text-gray-900 leading-snug truncate">${item.name}</h4>
-              <button onclick="removeItem('${item.key}')" class="text-gray-400 hover:text-red-500 transition text-xs font-bold" aria-label="Remove item">✕</button>
-            </div>
-            <p class="text-xs text-gray-500 mt-0.5">${item.variant}</p>
-            <div class="flex items-center justify-between mt-3">
-              <div class="inline-flex items-center border border-gray-200 rounded-lg overflow-hidden">
-                <button onclick="updateQty('${item.key}', -1)" class="px-2.5 py-1 text-xs font-bold hover:bg-gray-100">−</button>
-                <span class="px-2.5 py-1 text-xs font-bold">${item.qty}</span>
-                <button onclick="updateQty('${item.key}', 1)" class="px-2.5 py-1 text-xs font-bold hover:bg-gray-100">+</button>
-              </div>
-              <div class="text-right">
-                <p class="text-sm font-extrabold text-forest-900">${formatINR(item.price * item.qty)}</p>
-                <p class="text-[11px] text-gray-400 line-through">${formatINR(item.mrp * item.qty)}</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      `).join('');
-    }
-
-    // Drawer Controls
-    function openCart() {
-      document.getElementById('cart-backdrop').classList.remove('hidden');
-      document.getElementById('cart-drawer').classList.remove('translate-x-full');
-    }
-    function closeCart() {
-      document.getElementById('cart-backdrop').classList.add('hidden');
-      document.getElementById('cart-drawer').classList.add('translate-x-full');
-    }
-
-    function toggleMobileMenu() {
-      document.getElementById('mobile-menu').classList.toggle('hidden');
-    }
-
-    // Toast Notification
-    function showToast(message) {
-      const container = document.getElementById('toast-container');
-      const toast = document.createElement('div');
-      toast.className = 'toast-enter bg-forest-900 text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-xl shadow-xl border border-forest-700 flex items-center gap-2';
-      toast.innerHTML = `<span class="text-emerald-400">✓</span> <span>${message}</span>`;
-      container.appendChild(toast);
-      setTimeout(() => {
-        toast.remove();
-      }, 2600);
-    }
-
-    // Live Countdown Timer
-    function startCountdown() {
-      let remainingSeconds = 5 * 3600 + 42 * 60 + 18;
-      const timerEl = document.getElementById('countdown-timer');
-      setInterval(() => {
-        if (remainingSeconds <= 0) remainingSeconds = 6 * 3600;
-        remainingSeconds--;
-        const h = String(Math.floor(remainingSeconds / 3600)).padStart(2, '0');
-        const m = String(Math.floor((remainingSeconds % 3600) / 60)).padStart(2, '0');
-        const s = String(remainingSeconds % 60).padStart(2, '0');
-        timerEl.textContent = `${h}:${m}:${s}`;
-      }, 1000);
-    }
-
-    // Event Listeners
-    document.getElementById('cart-toggle-btn').addEventListener('click', openCart);
-    document.getElementById('cart-close-btn').addEventListener('click', closeCart);
-    document.getElementById('cart-backdrop').addEventListener('click', closeCart);
-    document.getElementById('mobile-menu-btn').addEventListener('click', toggleMobileMenu);
-
-    // Search toggle & live filter
-    const searchToggleBtn = document.getElementById('search-toggle-btn');
-    const searchBarContainer = document.getElementById('search-bar-container');
-    const searchInput = document.getElementById('search-input');
-    const searchClearBtn = document.getElementById('search-clear-btn');
-
-    searchToggleBtn.addEventListener('click', () => {
-      searchBarContainer.classList.toggle('hidden');
-      if (!searchBarContainer.classList.contains('hidden')) {
-        searchInput.focus();
-      }
-    });
-
-    searchInput.addEventListener('input', (e) => {
-      searchQuery = e.target.value;
-      searchClearBtn.classList.toggle('hidden', !searchQuery);
-      renderProducts();
-    });
-
-    searchClearBtn.addEventListener('click', () => {
-      searchInput.value = '';
-      searchQuery = '';
-      searchClearBtn.classList.add('hidden');
-      renderProducts();
-    });
-
-    // Newsletter form
-    document.getElementById('newsletter-form').addEventListener('submit', (e) => {
-      e.preventDefault();
-      const email = document.getElementById('newsletter-email').value.trim();
-      const feedback = document.getElementById('newsletter-feedback');
-      feedback.textContent = `Welcome to Jalpani Wellness! We've sent your insider discount code to ${email}.`;
-      feedback.classList.remove('hidden');
-      e.target.reset();
-    });
-
-    // Checkout Modal
-    document.getElementById('checkout-btn').addEventListener('click', () => {
-      const subtotal = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
-      document.getElementById('modal-order-total').textContent = formatINR(subtotal);
-      closeCart();
-      document.getElementById('checkout-modal').classList.remove('hidden');
-      cart = [];
-      updateCartUI();
-    });
-
-    document.getElementById('close-modal-btn').addEventListener('click', () => {
-      document.getElementById('checkout-modal').classList.add('hidden');
-    });
-
-    // Initialize Page
-    renderTabs();
-    renderProducts();
-    updateCartUI();
-    startCountdown();
-  </script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="products.js"></script>
 </body>
 </html>
