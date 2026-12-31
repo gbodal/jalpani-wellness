@@ -76,33 +76,35 @@
     }
     
 
-/* JALPANI WELLNESS - FULL WIDTH FIX */
-
-html,
-body {
+/* JALPANI FULL SCREEN WIDTH */
+html, body {
     width: 100% !important;
     max-width: 100% !important;
     margin: 0 !important;
-    padding: 0;
-    overflow-x: hidden;
+    padding: 0 !important;
+    overflow-x: hidden !important;
 }
 
-html body .max-w-7xl {
-    width: 96% !important;
-    max-width: 1600px !important;
+body {
+    min-width: 320px;
+}
+
+body .max-w-7xl {
+    width: 100% !important;
+    max-width: 100% !important;
     margin-left: auto !important;
     margin-right: auto !important;
 }
 
-html body section.max-w-7xl {
-    width: 96% !important;
-    max-width: 1600px !important;
+body section.max-w-7xl {
+    padding-left: clamp(16px, 3vw, 48px) !important;
+    padding-right: clamp(16px, 3vw, 48px) !important;
 }
 
-* {
-    box-sizing: border-box;
+img {
+    max-width: 100%;
+    height: auto;
 }
-
 
   </style>
 </head>
