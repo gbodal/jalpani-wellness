@@ -1,0 +1,31 @@
+/* Exact uploaded logo, framed without changing its source pixels. */
+.jp-logo {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  flex: 0 0 auto;
+  width: clamp(126px, 14vw, 178px);
+  aspect-ratio: 3.1 / 1;
+  border-radius: 9px;
+  background: #102f22;
+  box-sizing: border-box;
+}
+.jp-logo img {
+  position: absolute;
+  display: block;
+  top: 48%;
+  left: 52%;
+  transform: translate(-52%, -48%);
+  width: 116%;
+  max-width: none;
+  height: auto;
+  pointer-events: none;
+}
+.jp-logo-link {display:inline-flex; align-items:center; flex-shrink:0; text-decoration:none;}
+.jp-logo--footer {width:min(100%, 186px); background:#102f22;}
+.jp-logo--admin {width:clamp(132px, 14vw, 172px);}
+@media (max-width:550px) {
+ .jp-logo {width:128px; border-radius:7px;}
+ .jp-logo--admin {width:132px;}
+ .jp-logo--footer {width:168px;}
+}
