@@ -75,23 +75,34 @@
       animation: slideUp 0.25s ease-out forwards;
     }
     
-/* JALPANI WELLNESS - WIDE WEBSITE LAYOUT */
 
-.max-w-7xl {
-    max-width: 1440px !important;
-    width: calc(100% - 48px);
-    margin-left: auto;
-    margin-right: auto;
+/* JALPANI WELLNESS - FULL WIDTH FIX */
+
+html,
+body {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0;
+    overflow-x: hidden;
 }
 
-html, body {
-    width: 100%;
-    overflow-x: hidden;
+html body .max-w-7xl {
+    width: 96% !important;
+    max-width: 1600px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+html body section.max-w-7xl {
+    width: 96% !important;
+    max-width: 1600px !important;
 }
 
 * {
     box-sizing: border-box;
 }
+
 
   </style>
 </head>
